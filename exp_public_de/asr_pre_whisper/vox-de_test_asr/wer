@@ -1,0 +1,411 @@
+%WER 18.60 [ 239 / 1285, 29 ins, 166 del, 44 sub ]
+%SER 63.75 [ 51 / 80 ]
+Scored 80 sentences, 0 not present in hyp.
+================================================================================
+ALIGNMENTS
+
+Format:
+<utterance-id>, WER DETAILS
+<eps> ; reference  ; on ; the ; first ;  line
+  I   ;     S      ; =  ;  =  ;   S   ;   D  
+ and  ; hypothesis ; on ; the ; third ; <eps>
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_25, %WER 0.00 [ 0 / 10, 0 ins, 0 del, 0 sub ]
+im ; moment ; haben ; wir ; begonnen ; über ; die ; wirtschaftsfragen ; zu ; sprechen
+=  ;   =    ;   =   ;  =  ;    =     ;  =   ;  =  ;         =         ; =  ;    =    
+im ; moment ; haben ; wir ; begonnen ; über ; die ; wirtschaftsfragen ; zu ; sprechen
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_27, %WER 9.09 [ 2 / 22, 0 ins, 1 del, 1 sub ]
+während ; russland ; zum ; beispiel ; große ; ambitionen ; für ;  die  ; außen ; und ; sicherheitspolitische ; zusammenarbeit ; hat ; ist ; es ; bei ; den ; wirtschaftlichen ; themen ; derzeit ; weniger ; ehrgeizig
+   =    ;    =     ;  =  ;    =     ;   S   ;     =      ;  =  ;   D   ;   =   ;  =  ;           =           ;       =        ;  =  ;  =  ; =  ;  =  ;  =  ;        =         ;   =    ;    =    ;    =    ;     =    
+während ; russland ; zum ; beispiel ;  hohe ; ambitionen ; für ; <eps> ; außen ; und ; sicherheitspolitische ; zusammenarbeit ; hat ; ist ; es ; bei ; den ; wirtschaftlichen ; themen ; derzeit ; weniger ; ehrgeizig
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_29, %WER 0.00 [ 0 / 25, 0 ins, 0 del, 0 sub ]
+das ; gilt ; vor ; allem ; für ; das ; thema ; energie ; wo ; wir ; ja ; die ; übernahme ; der ; prinzipien ; der ; energiecharta ; anstreben ; transparenz ; gegenseitigkeit ; und ; nichtdiskriminierung ; als ; die ; wesentlichen
+ =  ;  =   ;  =  ;   =   ;  =  ;  =  ;   =   ;    =    ; =  ;  =  ; =  ;  =  ;     =     ;  =  ;     =      ;  =  ;       =       ;     =     ;      =      ;        =        ;  =  ;          =           ;  =  ;  =  ;      =      
+das ; gilt ; vor ; allem ; für ; das ; thema ; energie ; wo ; wir ; ja ; die ; übernahme ; der ; prinzipien ; der ; energiecharta ; anstreben ; transparenz ; gegenseitigkeit ; und ; nichtdiskriminierung ; als ; die ; wesentlichen
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_31, %WER 40.00 [ 2 / 5, 0 ins, 1 del, 1 sub ]
+das ; gilt ; es ;       wieder       ; herzustellen
+ =  ;  =   ; =  ;         S          ;      D      
+das ; gilt ; es ; wiederherzustellen ;    <eps>    
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_4, %WER 0.00 [ 0 / 8, 0 ins, 0 del, 0 sub ]
+unsere ; gemeinsamen ; interessen ; sind ; vielfältig ; und ; überschneiden ; sich
+  =    ;      =      ;     =      ;  =   ;     =      ;  =  ;       =       ;  =  
+unsere ; gemeinsamen ; interessen ; sind ; vielfältig ; und ; überschneiden ; sich
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_41, %WER 12.50 [ 2 / 16, 0 ins, 2 del, 0 sub ]
+  b   ; russlands ; implementierung ; von ; höheren ; standards ; zum ; schutz ; persönlicher ; daten ; ebenfalls ; generell ; unsere ; gute ; zusammenarbeit ; erleichtern
+  D   ;     D     ;        =        ;  =  ;    =    ;     =     ;  =  ;   =    ;      =       ;   =   ;     =     ;    =     ;   =    ;  =   ;       =        ;      =     
+<eps> ;   <eps>   ; implementierung ; von ; höheren ; standards ; zum ; schutz ; persönlicher ; daten ; ebenfalls ; generell ; unsere ; gute ; zusammenarbeit ; erleichtern
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_5, %WER 11.54 [ 3 / 26, 0 ins, 2 del, 1 sub ]
+ob ; wir ; hier ; an ; die ; wirtschaftlichen ; kontakte ; denken ; oder ; zum ; beispiel ; an ; die ; gemeinsame ; arbeit ; als ; partner ; im ; nahostquartett ; oder ; wie ; gestern ; bei ;     afghanistan     ;  und  ; pakistan
+=  ;  =  ;  =   ; =  ;  =  ;        =         ;    =     ;   =    ;  =   ;  =  ;    =     ; =  ;  =  ;     =      ;   =    ;  =  ;    =    ; =  ;       =        ;  =   ;  =  ;    =    ;  =  ;          S          ;   D   ;    D    
+ob ; wir ; hier ; an ; die ; wirtschaftlichen ; kontakte ; denken ; oder ; zum ; beispiel ; an ; die ; gemeinsame ; arbeit ; als ; partner ; im ; nahostquartett ; oder ; wie ; gestern ; bei ; afghanistanpakistan ; <eps> ;  <eps>  
+================================================================================
+20090401-0900-PLENARY-11-de_20090401-15-23-05_8, %WER 3.85 [ 1 / 26, 1 ins, 0 del, 0 sub ]
+was ; handel ; und ; <eps> ; energie ; betrifft ; sind ; wir ; wohl ; gegenseitig ; voneinander ; abhängig ; oder ; ich ; würde ; besser ; sagen ; wir ; sind ; jeder ; für ; den ; anderen ; ein ; unentbehrlicher ; partner ; geworden
+ =  ;   =    ;  =  ;   I   ;    =    ;    =     ;  =   ;  =  ;  =   ;      =      ;      =      ;    =     ;  =   ;  =  ;   =   ;   =    ;   =   ;  =  ;  =   ;   =   ;  =  ;  =  ;    =    ;  =  ;        =        ;    =    ;    =    
+was ; handel ; und ;  was  ; energie ; betrifft ; sind ; wir ; wohl ; gegenseitig ; voneinander ; abhängig ; oder ; ich ; würde ; besser ; sagen ; wir ; sind ; jeder ; für ; den ; anderen ; ein ; unentbehrlicher ; partner ; geworden
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_10, %WER 5.00 [ 1 / 20, 0 ins, 0 del, 1 sub ]
+manchmal ; frage ; ich ; mich ; allerdings ; auch ; warum ; es ; erst ; einer ;    so   ; dramatischen ; krise ; bedarf ; bis ; wir ; einen ; solchen ; schritt ; tun
+   =     ;   =   ;  =  ;  =   ;     =      ;  =   ;   =   ; =  ;  =   ;   =   ;    S    ;      =       ;   =   ;   =    ;  =  ;  =  ;   =   ;    =    ;    =    ;  = 
+manchmal ; frage ; ich ; mich ; allerdings ; auch ; warum ; es ; erst ; einer ; solchen ; dramatischen ; krise ; bedarf ; bis ; wir ; einen ; solchen ; schritt ; tun
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_13, %WER 10.00 [ 1 / 10, 0 ins, 0 del, 1 sub ]
+sie ; dürfen ; erst ; gar ; nicht ; in ; eine ; längere ; arbeitslosigkeit ; abgleiten
+ =  ;   =    ;  S   ;  =  ;   =   ; =  ;  =   ;    =    ;        =         ;     =    
+sie ; dürfen ;  es  ; gar ; nicht ; in ; eine ; längere ; arbeitslosigkeit ; abgleiten
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_21, %WER 0.00 [ 0 / 24, 0 ins, 0 del, 0 sub ]
+dazu ; besteht ; auch ; momentan ; gar ; kein ; anlass ; denn ; den ; projektantragstellern ; wird ; genug ; spielraum ; gelassen ; um ; selbst ; auf ; die ; konkreten ; arbeitsmarktbedürfnisse ; entsprechend ; reagieren ; zu ; können
+ =   ;    =    ;  =   ;    =     ;  =  ;  =   ;   =    ;  =   ;  =  ;           =           ;  =   ;   =   ;     =     ;    =     ; =  ;   =    ;  =  ;  =  ;     =     ;            =            ;      =       ;     =     ; =  ;   =   
+dazu ; besteht ; auch ; momentan ; gar ; kein ; anlass ; denn ; den ; projektantragstellern ; wird ; genug ; spielraum ; gelassen ; um ; selbst ; auf ; die ; konkreten ; arbeitsmarktbedürfnisse ; entsprechend ; reagieren ; zu ; können
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_23, %WER 11.11 [ 3 / 27, 2 ins, 1 del, 0 sub ]
+ich ; möchte ; mich ; noch ; dafür ; entschuldigen ; dass ; ich ; dem ; verlauf ; der ; debatte ; nicht ;  bis  ; zum ; schluss ; folgen ; kann ; da ; ich ; jetzt ; in ; den ; vermittlungsausschuss ; zur ; arbeitszeitrichtlinie ; muss ; <eps>  ; <eps>
+ =  ;   =    ;  =   ;  =   ;   =   ;       =       ;  =   ;  =  ;  =  ;    =    ;  =  ;    =    ;   =   ;   D   ;  =  ;    =    ;   =    ;  =   ; =  ;  =  ;   =   ; =  ;  =  ;           =           ;  =  ;           =           ;  =   ;   I    ;   I  
+ich ; möchte ; mich ; noch ; dafür ; entschuldigen ; dass ; ich ; dem ; verlauf ; der ; debatte ; nicht ; <eps> ; zum ; schluss ; folgen ; kann ; da ; ich ; jetzt ; in ; den ; vermittlungsausschuss ; zur ; arbeitszeitrichtlinie ; muss ; vielen ;  dank
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_4, %WER 100.00 [ 13 / 13, 0 ins, 11 del, 2 sub ]
+ denn  ; inzwischen ; leiden ; immer ;  mehr ; menschen ; unter ;  den  ; arbeitsmarktpolitischen ; folgen ; dieser ; internationalen ; finanzkrise
+  S    ;     S      ;   D    ;   D   ;   D   ;    D     ;   D   ;   D   ;            D            ;   D    ;   D    ;        D        ;      D     
+vielen ;    dank    ; <eps>  ; <eps> ; <eps> ;  <eps>   ; <eps> ; <eps> ;          <eps>          ; <eps>  ; <eps>  ;      <eps>      ;    <eps>   
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_7, %WER 20.00 [ 2 / 10, 1 ins, 0 del, 1 sub ]
+<eps> ; damit ; tragen ; wir ; erheblich ; zur ; entbürokratisierung ; des ; europäischen ; sozialfonds ; bei
+  I   ;   =   ;   =    ;  =  ;     =     ;  =  ;          =          ;  =  ;      =       ;      S      ;  = 
+ und  ; damit ; tragen ; wir ; erheblich ; zur ; entbürokratisierung ; des ; europäischen ; sozialfunks ; bei
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_8, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+die ; mittelbewilligung ; wird ; vereinfacht ; und ; dadurch ; wird ; dann ; auch ; der ; mittelabfluss ; beschleunigt
+ =  ;         =         ;  =   ;      =      ;  =  ;    =    ;  =   ;  =   ;  =   ;  =  ;       =       ;      =      
+die ; mittelbewilligung ; wird ; vereinfacht ; und ; dadurch ; wird ; dann ; auch ; der ; mittelabfluss ; beschleunigt
+================================================================================
+20090401-0900-PLENARY-14-de_20090401-19-13-13_9, %WER 0.00 [ 0 / 22, 0 ins, 0 del, 0 sub ]
+monatelange ; antragsverfahren ; und ; schwierige ; abrechnungsmodalitäten ; die ; bis ; hin ; zu ; belegen ; der ; einzelnen ; bus ; und ; straßenbahnfahrkarten ; der ; maßnahmeteilnehmer ; gingen ; haben ; nun ; ein ; ende
+     =      ;        =         ;  =  ;     =      ;           =            ;  =  ;  =  ;  =  ; =  ;    =    ;  =  ;     =     ;  =  ;  =  ;           =           ;  =  ;         =          ;   =    ;   =   ;  =  ;  =  ;  =  
+monatelange ; antragsverfahren ; und ; schwierige ; abrechnungsmodalitäten ; die ; bis ; hin ; zu ; belegen ; der ; einzelnen ; bus ; und ; straßenbahnfahrkarten ; der ; maßnahmeteilnehmer ; gingen ; haben ; nun ; ein ; ende
+================================================================================
+20110927-0900-PLENARY-11-de_20110927-15-35-10_6, %WER 42.86 [ 6 / 14, 2 ins, 2 del, 2 sub ]
+ den   ; sollten ;  wir  ; umsetzen ; der ; wird ; auch ; laufend ; wenn ; auch ; nicht ; genügend ; schnell ; umgesetzt ; <eps> ; <eps>
+  S    ;    S    ;   D   ;    D     ;  =  ;  =   ;  =   ;    =    ;  =   ;  =   ;   =   ;    =     ;    =    ;     =     ;   I   ;   I  
+umsatz ;   und   ; <eps> ;  <eps>   ; der ; wird ; auch ; laufend ; wenn ; auch ; nicht ; genügend ; schnell ; umgesetzt ;  ich  ;  war 
+================================================================================
+20110927-0900-PLENARY-11-de_20110927-16-17-27_6, %WER 10.00 [ 3 / 30, 0 ins, 2 del, 1 sub ]
+ ich  ; hoffe ; trotzdem ; dass ; die ; österreichischen ; grünen ; zustimmen ; werden ; denn ; wir ; brauchen ; die ; grünen ; in ; österreich ; nicht ; nur ; in ; österreich ; aber ; aus ; arithmetischen ; parlamentarischen ; gründen ; in ; österreich ; in ; besonderem ; maße
+  D   ;   D   ;    =     ;  =   ;  =  ;        =         ;   =    ;     =     ;   =    ;  S   ;  =  ;    =     ;  =  ;   =    ; =  ;     =      ;   =   ;  =  ; =  ;     =      ;  =   ;  =  ;       =        ;         =         ;    =    ; =  ;     =      ; =  ;     =      ;  =  
+<eps> ; <eps> ; trotzdem ; dass ; die ; österreichischen ; grünen ; zustimmen ; werden ; weil ; wir ; brauchen ; die ; grünen ; in ; österreich ; nicht ; nur ; in ; österreich ; aber ; aus ; arithmetischen ; parlamentarischen ; gründen ; in ; österreich ; in ; besonderem ; maße
+================================================================================
+20111116-0900-PLENARY-3-de_20111116-11-38-53_13, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+ich ; habe ; auf ; diese ; idee ; nicht ; verzichtet ; aber ; andere ; haben ; sie ; nicht ; gewollt
+ =  ;  =   ;  =  ;   =   ;  =   ;   =   ;     =      ;  =   ;   =    ;   =   ;  =  ;   =   ;    =   
+ich ; habe ; auf ; diese ; idee ; nicht ; verzichtet ; aber ; andere ; haben ; sie ; nicht ; gewollt
+================================================================================
+20141022-0900-PLENARY-18-de_20141022-21-39-12_6, %WER 13.89 [ 5 / 36, 2 ins, 2 del, 1 sub ]
+deshalb ; verstehe ; ich ; auch ; die ; vorbehalte ; nicht ; die ; der ; rat ; gegen ; ein ; anderes ; verfahren ; bei ; der ; entlastung ; hat ; und ; ich ; verstehe ; auch ; nicht ; warum ; die ; ratspräsidentschaft ; und ; der ; rat ;  dem  ; parlament ; die ; geforderten ; informationen ; <eps> ;   <eps>   ; nicht ; übermitteln
+   =    ;    =     ;  =  ;  =   ;  =  ;     =      ;   =   ;  =  ;  =  ;  =  ;   =   ;  =  ;    =    ;     =     ;  =  ;  =  ;     =      ;  =  ;  =  ;  =  ;    =     ;  =   ;   =   ;   =   ;  =  ;          =          ;  =  ;  =  ;  =  ;   D   ;     D     ;  =  ;      =      ;       =       ;   I   ;     I     ;   =   ;      S     
+deshalb ; verstehe ; ich ; auch ; die ; vorbehalte ; nicht ; die ; der ; rat ; gegen ; ein ; anderes ; verfahren ; bei ; der ; entlastung ; hat ; und ; ich ; verstehe ; auch ; nicht ; warum ; die ; ratspräsidentschaft ; und ; der ; rat ; <eps> ;   <eps>   ; die ; geforderten ; informationen ;  dem  ; parlament ; nicht ; übermittelt
+================================================================================
+20170403-0900-PLENARY-17-de_20170403-20-46-48_5, %WER 0.00 [ 0 / 17, 0 ins, 0 del, 0 sub ]
+das ; entspricht ; etwa ; einem ; viertel ; der ; jährlichen ; emissionen ; aus ; fossilen ; brennstoffen ; hier ; bei ; uns ; in ; der ; eu
+ =  ;     =      ;  =   ;   =   ;    =    ;  =  ;     =      ;     =      ;  =  ;    =     ;      =       ;  =   ;  =  ;  =  ; =  ;  =  ; = 
+das ; entspricht ; etwa ; einem ; viertel ; der ; jährlichen ; emissionen ; aus ; fossilen ; brennstoffen ; hier ; bei ; uns ; in ; der ; eu
+================================================================================
+20170403-0900-PLENARY-17-de_20170403-20-46-48_7, %WER 12.50 [ 1 / 8, 0 ins, 1 del, 0 sub ]
+ aber ; auch ; wertvolle ; pflanzen ; und ; tiere ; gehen ; verloren
+  D   ;  =   ;     =     ;    =     ;  =  ;   =   ;   =   ;    =    
+<eps> ; auch ; wertvolle ; pflanzen ; und ; tiere ; gehen ; verloren
+================================================================================
+20170517-0900-PLENARY-20-de_20170517-20-30-57_11, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+wir ; haben ; immer ; gesagt ; handel ; ist ; für ; uns ; nicht ; nur ; eine ; ökonomische ; frage
+ =  ;   =   ;   =   ;   =    ;   =    ;  =  ;  =  ;  =  ;   =   ;  =  ;  =   ;      =      ;   =  
+wir ; haben ; immer ; gesagt ; handel ; ist ; für ; uns ; nicht ; nur ; eine ; ökonomische ; frage
+================================================================================
+20170517-0900-PLENARY-20-de_20170517-20-30-57_13, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+handelspolitik ; muss ; auch ; dazu ; dienen ; weltweit ; grundlegende ; nachhaltigkeitsziele ; und ; grundlegende ; arbeitnehmerrechte ; zu ; verankern
+      =        ;  =   ;  =   ;  =   ;   =    ;    =     ;      =       ;          =           ;  =  ;      =       ;         =          ; =  ;     =    
+handelspolitik ; muss ; auch ; dazu ; dienen ; weltweit ; grundlegende ; nachhaltigkeitsziele ; und ; grundlegende ; arbeitnehmerrechte ; zu ; verankern
+================================================================================
+20170517-0900-PLENARY-20-de_20170517-20-30-57_17, %WER 11.11 [ 2 / 18, 1 ins, 1 del, 0 sub ]
+allerdings ; fordern ; wir ;  <eps>  ; auch ; die ; kommission ; auf ; energischer ; als ; bisher ; auf ; die ; einhaltung ; der ; grundlegenden ; gewerkschaftsrechte ; zu ; drängen
+    =      ;    D    ;  =  ;    I    ;  =   ;  =  ;     =      ;  =  ;      =      ;  =  ;   =    ;  =  ;  =  ;     =      ;  =  ;       =       ;          =          ; =  ;    =   
+allerdings ;  <eps>  ; wir ; fordern ; auch ; die ; kommission ; auf ; energischer ; als ; bisher ; auf ; die ; einhaltung ; der ; grundlegenden ; gewerkschaftsrechte ; zu ; drängen
+================================================================================
+20170517-0900-PLENARY-20-de_20170517-20-30-57_18, %WER 10.53 [ 2 / 19, 1 ins, 0 del, 1 sub ]
+die ; verletzung ; der ; gewerkschaftlichen ; rechte ; durch ; die ; koreanische ; regierung ; muss ; gegenstand ; des ; streitbeilegungsmechanismus ; werden ; der ; im ; <eps> ; handelsabkommen ; vorgesehen ; ist
+ =  ;     =      ;  =  ;         =          ;   =    ;   =   ;  =  ;      =      ;     =     ;  =   ;     =      ;  =  ;              =              ;   =    ;  =  ; S  ;   I   ;        =        ;     =      ;  = 
+die ; verletzung ; der ; gewerkschaftlichen ; rechte ; durch ; die ; koreanische ; regierung ; muss ; gegenstand ; des ; streitbeilegungsmechanismus ; werden ; der ; in ;  dem  ; handelsabkommen ; vorgesehen ; ist
+================================================================================
+20170531-0900-PLENARY-12-de_20170531-19-47-42_3, %WER 0.00 [ 0 / 23, 0 ins, 0 del, 0 sub ]
+denn ; und ; das ; ist ; die ; wichtige ; begründung ; die ; daten ; über ; die ; wirtschaftliche ; entwicklung ; und ; die ; soziale ; lage ; in ; der ; ukraine ; sind ; keineswegs ; zufriedenstellend
+ =   ;  =  ;  =  ;  =  ;  =  ;    =     ;     =      ;  =  ;   =   ;  =   ;  =  ;        =        ;      =      ;  =  ;  =  ;    =    ;  =   ; =  ;  =  ;    =    ;  =   ;     =      ;         =        
+denn ; und ; das ; ist ; die ; wichtige ; begründung ; die ; daten ; über ; die ; wirtschaftliche ; entwicklung ; und ; die ; soziale ; lage ; in ; der ; ukraine ; sind ; keineswegs ; zufriedenstellend
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-18-56-49_13, %WER 0.00 [ 0 / 6, 0 ins, 0 del, 0 sub ]
+die ; strukturpolitik ; ist ; nicht ; nur ; wachstumsmotor
+ =  ;        =        ;  =  ;   =   ;  =  ;       =       
+die ; strukturpolitik ; ist ; nicht ; nur ; wachstumsmotor
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-18-56-49_19, %WER 0.00 [ 0 / 4, 0 ins, 0 del, 0 sub ]
+denn ; natürlich ; besteht ; verbesserungsbedarf
+ =   ;     =     ;    =    ;          =         
+denn ; natürlich ; besteht ; verbesserungsbedarf
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-18-56-49_24, %WER 0.00 [ 0 / 5, 0 ins, 0 del, 0 sub ]
+und ; wir ; brauchen ; flexiblere ; regeln
+ =  ;  =  ;    =     ;     =      ;   =   
+und ; wir ; brauchen ; flexiblere ; regeln
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-18-56-49_30, %WER 5.56 [ 1 / 18, 0 ins, 0 del, 1 sub ]
+mein ; wunsch ; ist ; es ; dass ; das ; parlament ; hier ; ein ; klares ; starkes ; signal ; setzt ; für ; die ; beibehaltung ; der ;  kohäsionspolitik
+ =   ;   =    ;  =  ; =  ;  =   ;  =  ;     =     ;  =   ;  =  ;   =    ;    =    ;   =    ;   =   ;  =  ;  =  ;      =       ;  =  ;         S        
+mein ; wunsch ; ist ; es ; dass ; das ; parlament ; hier ; ein ; klares ; starkes ; signal ; setzt ; für ; die ; beibehaltung ; der ; koalitionspolitik
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-18-56-49_31, %WER 8.00 [ 2 / 25, 0 ins, 0 del, 2 sub ]
+gleichzeitig ; wissen ; vor ; allem ; die ; kolleginnen ; und ;   kollegen  ; aus ; dem ; regi ; im ; ausschuss ; gibt ; es ; zwei ; streitpunkte ; wo ; unsere ; fraktionen ; sehr ; sehr ; unterschiedliche ; auffassungen ; haben
+     =       ;   =    ;  =  ;   =   ;  =  ;      S      ;  =  ;      S      ;  =  ;  =  ;  =   ; =  ;     =     ;  =   ; =  ;  =   ;      =       ; =  ;   =    ;     =      ;  =   ;  =   ;        =         ;      =       ;   =  
+gleichzeitig ; wissen ; vor ; allem ; die ;   kollegen  ; und ; kolleginnen ; aus ; dem ; regi ; im ; ausschuss ; gibt ; es ; zwei ; streitpunkte ; wo ; unsere ; fraktionen ; sehr ; sehr ; unterschiedliche ; auffassungen ; haben
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-18-56-49_33, %WER 0.00 [ 0 / 7, 0 ins, 0 del, 0 sub ]
+zu ; beiden ; themen ; gibt ; es ; morgen ; änderungsanträge
+=  ;   =    ;   =    ;  =   ; =  ;   =    ;        =        
+zu ; beiden ; themen ; gibt ; es ; morgen ; änderungsanträge
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-20-17-07_10, %WER 16.67 [ 4 / 24, 3 ins, 0 del, 1 sub ]
+<eps> ; ich ; wünsche ; mir ; so ; sehr ; dass ; im ; nächsten ; jahr ; die ; kommission ; einen ;   <eps>   ; <eps> ; legislativvorschlag ; macht ; denn ; den ; brauchen ; wir ; weil ; hier ; schnell ; gearbeitet ; werden ; muss
+  I   ;  =  ;    =    ;  =  ; =  ;  =   ;  =   ; =  ;    =     ;  =   ;  =  ;     =      ;   =   ;     I     ;   I   ;          =          ;   =   ;  =   ;  =  ;    =     ;  =  ;  =   ;  S   ;    =    ;     =      ;   =    ;  =  
+ und  ; ich ; wünsche ; mir ; so ; sehr ; dass ; im ; nächsten ; jahr ; die ; kommission ; einen ; vorschlag ; einen ; legislativvorschlag ; macht ; denn ; den ; brauchen ; wir ; weil ;  es  ; schnell ; gearbeitet ; werden ; muss
+================================================================================
+20170612-0900-PLENARY-13-de_20170612-20-17-07_9, %WER 19.05 [ 4 / 21, 0 ins, 4 del, 0 sub ]
+ denn ; das ; wollen ;  wir  ;  das  ; haben ; auch ; die ; ganzen ; redner ; und ; rednerinnen ; immer ; wieder ; gesagt ; wir ; brauchen ; das ; wesentliche ; im ; blick
+  D   ;  =  ;   D    ;   D   ;   D   ;   =   ;  =   ;  =  ;   =    ;   =    ;  =  ;      =      ;   =   ;   =    ;   =    ;  =  ;    =     ;  =  ;      =      ; =  ;   =  
+<eps> ; das ; <eps>  ; <eps> ; <eps> ; haben ; auch ; die ; ganzen ; redner ; und ; rednerinnen ; immer ; wieder ; gesagt ; wir ; brauchen ; das ; wesentliche ; im ; blick
+================================================================================
+20170613-0900-PLENARY-14-de_20170613-18-10-13_2, %WER 0.00 [ 0 / 20, 0 ins, 0 del, 0 sub ]
+ich ; danke ; ihnen ; verehrter ; herr ; kommissar ; vor ; allem ; für ; ihre ; sehr ; ausführliche ; antwort ; zu ; beginn ; dieser ; diskussionsrunde ; hier ; im ; parlament
+ =  ;   =   ;   =   ;     =     ;  =   ;     =     ;  =  ;   =   ;  =  ;  =   ;  =   ;      =       ;    =    ; =  ;   =    ;   =    ;        =         ;  =   ; =  ;     =    
+ich ; danke ; ihnen ; verehrter ; herr ; kommissar ; vor ; allem ; für ; ihre ; sehr ; ausführliche ; antwort ; zu ; beginn ; dieser ; diskussionsrunde ; hier ; im ; parlament
+================================================================================
+20170613-0900-PLENARY-14-de_20170613-18-10-13_6, %WER 0.00 [ 0 / 23, 0 ins, 0 del, 0 sub ]
+deswegen ; müssen ; wir ; hier ; diskutieren ; und ; deswegen ; müssen ; wir ; hier ; miteinander ; streiten ; und ; gucken ; dass ; wir ; das ; in ; zukunft ; sehr ; viel ; besser ; hinbekommen
+   =     ;   =    ;  =  ;  =   ;      =      ;  =  ;    =     ;   =    ;  =  ;  =   ;      =      ;    =     ;  =  ;   =    ;  =   ;  =  ;  =  ; =  ;    =    ;  =   ;  =   ;   =    ;      =     
+deswegen ; müssen ; wir ; hier ; diskutieren ; und ; deswegen ; müssen ; wir ; hier ; miteinander ; streiten ; und ; gucken ; dass ; wir ; das ; in ; zukunft ; sehr ; viel ; besser ; hinbekommen
+================================================================================
+20170614-0900-PLENARY-16-de_20170614-16-47-37_1, %WER 18.18 [ 4 / 22, 2 ins, 1 del, 1 sub ]
+die ;     taxe     ; berichte ; haben ; ganz ; eindeutig ; gezeigt ; seit ; vielen ; jahren ; ist ; bekannt ; wo ; steuerschlupflöcher ; herkommen ; durch ; die ; kombination ; von ; überkomplexen ; nationalen ; steuersystemen ; <eps> ;   <eps>   
+ =  ;      S       ;    D     ;   =   ;  =   ;     =     ;    =    ;  =   ;   =    ;   =    ;  =  ;    =    ; =  ;          =          ;     =     ;   =   ;  =  ;      =      ;  =  ;       =       ;     =      ;       =        ;   I   ;     I     
+die ; taxeberichte ;  <eps>   ; haben ; ganz ; eindeutig ; gezeigt ; seit ; vielen ; jahren ; ist ; bekannt ; wo ; steuerschlupflöcher ; herkommen ; durch ; die ; kombination ; von ; überkomplexen ; nationalen ; steuersystemen ;  die  ; kontinente
+================================================================================
+20170614-0900-PLENARY-16-de_20170614-16-47-37_12, %WER 0.00 [ 0 / 10, 0 ins, 0 del, 0 sub ]
+wird ; der ; rechtsstaat ; hier ; durchgesetzt ; wenn ; die ; namen ; genannt ; sind
+ =   ;  =  ;      =      ;  =   ;      =       ;  =   ;  =  ;   =   ;    =    ;  =  
+wird ; der ; rechtsstaat ; hier ; durchgesetzt ; wenn ; die ; namen ; genannt ; sind
+================================================================================
+20170614-0900-PLENARY-16-de_20170614-16-47-37_9, %WER 0.00 [ 0 / 11, 0 ins, 0 del, 0 sub ]
+das ; ist ; doch ; eine ; schreckliche ; situation ; da ; muss ; doch ; aufgeräumt ; werden
+ =  ;  =  ;  =   ;  =   ;      =       ;     =     ; =  ;  =   ;  =   ;     =      ;   =   
+das ; ist ; doch ; eine ; schreckliche ; situation ; da ; muss ; doch ; aufgeräumt ; werden
+================================================================================
+20170614-0900-PLENARY-16-de_20170614-16-50-48_2, %WER 100.00 [ 21 / 21, 0 ins, 19 del, 2 sub ]
+ nach  ; den  ;  mir  ; vorliegenden ; informationen ;  hat  ;  sich ;  aber ; malta ; bisher ; nicht ; bereit ; erklärt ;  die  ; europäische ; staatsanwaltschaft ;   zu  ; unterstützen ;  und  ; ebenfalls ; einzuführen
+  S    ;  S   ;   D   ;      D       ;       D       ;   D   ;   D   ;   D   ;   D   ;   D    ;   D   ;   D    ;    D    ;   D   ;      D      ;         D          ;   D   ;      D       ;   D   ;     D     ;      D     
+vielen ; dank ; <eps> ;    <eps>     ;     <eps>     ; <eps> ; <eps> ; <eps> ; <eps> ; <eps>  ; <eps> ; <eps>  ;  <eps>  ; <eps> ;    <eps>    ;       <eps>        ; <eps> ;    <eps>     ; <eps> ;   <eps>   ;    <eps>   
+================================================================================
+20170705-0900-PLENARY-21-de_20170705-22-08-31_12, %WER 0.00 [ 0 / 15, 0 ins, 0 del, 0 sub ]
+wesentlicher ; gegenstand ; des ; berichtes ; ist ; dass ; wir ; die ; streitbeilegungsverfahren ; die ; bisher ; ineffizient ; sind ; verbessern ; wollen
+     =       ;     =      ;  =  ;     =     ;  =  ;  =   ;  =  ;  =  ;             =             ;  =  ;   =    ;      =      ;  =   ;     =      ;   =   
+wesentlicher ; gegenstand ; des ; berichtes ; ist ; dass ; wir ; die ; streitbeilegungsverfahren ; die ; bisher ; ineffizient ; sind ; verbessern ; wollen
+================================================================================
+20170705-0900-PLENARY-21-de_20170705-22-08-31_16, %WER 0.00 [ 0 / 22, 0 ins, 0 del, 0 sub ]
+deshalb ; ist ; es ; gut ; dass ; ein ; konkreter ; vorschlag ; vorliegt ; der ; nun ; die ; mitgliedstaaten ; verpflichtet ; für ; die ; bürgerinnen ; und ; bürger ; ein ; streitbeilegungsverfahren ; aufzusetzen
+   =    ;  =  ; =  ;  =  ;  =   ;  =  ;     =     ;     =     ;    =     ;  =  ;  =  ;  =  ;        =        ;      =       ;  =  ;  =  ;      =      ;  =  ;   =    ;  =  ;             =             ;      =     
+deshalb ; ist ; es ; gut ; dass ; ein ; konkreter ; vorschlag ; vorliegt ; der ; nun ; die ; mitgliedstaaten ; verpflichtet ; für ; die ; bürgerinnen ; und ; bürger ; ein ; streitbeilegungsverfahren ; aufzusetzen
+================================================================================
+20170705-0900-PLENARY-21-de_20170705-22-08-31_19, %WER 20.00 [ 4 / 20, 0 ins, 3 del, 1 sub ]
+ wir   ; wollen ;  also ;  dass ; der ; bürger ; schneller ; eine ; auskunft ; bekommt ; ob ; seine ; beschwerde ; überhaupt ; angenommen ; wird ; ob ; sie ; berechtigt ; ist
+  S    ;   D    ;   D   ;   D   ;  =  ;   =    ;     =     ;  =   ;    =     ;    =    ; =  ;   =   ;     =      ;     =     ;     =      ;  =   ; =  ;  =  ;     =      ;  = 
+sodass ; <eps>  ; <eps> ; <eps> ; der ; bürger ; schneller ; eine ; auskunft ; bekommt ; ob ; seine ; beschwerde ; überhaupt ; angenommen ; wird ; ob ; sie ; berechtigt ; ist
+================================================================================
+20171113-0900-PLENARY-13-de_20171113-18-26-05_2, %WER 7.14 [ 1 / 14, 0 ins, 1 del, 0 sub ]
+ und  ; ich ; bin ; sicher ; dass ; ihre ; bedeutung ; in ; naher ; zukunft ; sogar ; noch ; zunehmen ; wird
+  D   ;  =  ;  =  ;   =    ;  =   ;  =   ;     =     ; =  ;   =   ;    =    ;   =   ;  =   ;    =     ;  =  
+<eps> ; ich ; bin ; sicher ; dass ; ihre ; bedeutung ; in ; naher ; zukunft ; sogar ; noch ; zunehmen ; wird
+================================================================================
+20171114-0900-PLENARY-20-de_20171114-22-30-25_1, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+was ; noch ; gar ; nicht ; erwähnt ; worden ; ist ; auch ; das ; insektensterben ; geht ; dramatisch ; vonstatten
+ =  ;  =   ;  =  ;   =   ;    =    ;   =    ;  =  ;  =   ;  =  ;        =        ;  =   ;     =      ;     =     
+was ; noch ; gar ; nicht ; erwähnt ; worden ; ist ; auch ; das ; insektensterben ; geht ; dramatisch ; vonstatten
+================================================================================
+20171114-0900-PLENARY-20-de_20171114-22-30-25_9, %WER 12.50 [ 1 / 8, 0 ins, 1 del, 0 sub ]
+aber ; mensch ; natur ;  und  ; wirtschaft ; das ; gehört ; zusammen
+ =   ;   =    ;   =   ;   D   ;     =      ;  =  ;   =    ;    =    
+aber ; mensch ; natur ; <eps> ; wirtschaft ; das ; gehört ; zusammen
+================================================================================
+20171212-0900-PLENARY-23-de_20171212-23-54-39_15, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+also ; diese ; panikmache ; es ; würde ; keinen ; döner ; mehr ; geben ; ist ; völlig ; daneben
+ =   ;   =   ;     =      ; =  ;   =   ;   =    ;   =   ;  =   ;   =   ;  =  ;   =    ;    =   
+also ; diese ; panikmache ; es ; würde ; keinen ; döner ; mehr ; geben ; ist ; völlig ; daneben
+================================================================================
+20180116-0900-PLENARY-18-de_20180116-21-42-55_11, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+also ; auch ; da ; gibt ; es ; möglichkeiten ; über ; sanktionen ; nachzudenken
+ =   ;  =   ; =  ;  =   ; =  ;       =       ;  =   ;     =      ;      =      
+also ; auch ; da ; gibt ; es ; möglichkeiten ; über ; sanktionen ; nachzudenken
+================================================================================
+20180116-0900-PLENARY-18-de_20180116-21-42-55_13, %WER 50.00 [ 5 / 10, 1 ins, 3 del, 1 sub ]
+ das  ;  ist  ; nämlich ; auch ; mit ; einigen ; unserer ;  handelspartner ; sehr ; sinnvoll ; <eps>
+  D   ;   D   ;    D    ;  =   ;  =  ;    =    ;    =    ;        S        ;  =   ;    =     ;   I  
+<eps> ; <eps> ;  <eps>  ; auch ; mit ; einigen ; unserer ; handelspartnern ; sehr ; sinnvoll ;  und 
+================================================================================
+20180116-0900-PLENARY-18-de_20180116-21-42-55_6, %WER 7.69 [ 1 / 13, 1 ins, 0 del, 0 sub ]
+<eps> ; es ; ist ; auch ; darauf ; zu ; achten ; dass ; die ; zivilgesellschaft ; über ; ausreichende ; ressourcen ; verfügt
+  I   ; =  ;  =  ;  =   ;   =    ; =  ;   =    ;  =   ;  =  ;         =         ;  =   ;      =       ;     =      ;    =   
+ und  ; es ; ist ; auch ; darauf ; zu ; achten ; dass ; die ; zivilgesellschaft ; über ; ausreichende ; ressourcen ; verfügt
+================================================================================
+20180228-0900-PLENARY-18-de_20180228-18-44-45_2, %WER 4.76 [ 1 / 21, 0 ins, 0 del, 1 sub ]
+der ; kommissar ; hat ; den ; hauptkritikpunkt ; den ; hauptstreitpunkt ; vorhin ; schon ; angesprochen ; einen ; streitpunkt ; der ; vermutlich ; zwischen ; parlament ; und ; kommission ; auch ; bleiben ; wird
+ =  ;     =     ;  =  ;  =  ;        =         ;  =  ;        =         ;   =    ;   =   ;      =       ;   S   ;      =      ;  =  ;     =      ;    =     ;     =     ;  =  ;     =      ;  =   ;    =    ;  =  
+der ; kommissar ; hat ; den ; hauptkritikpunkt ; den ; hauptstreitpunkt ; vorhin ; schon ; angesprochen ;  ein  ; streitpunkt ; der ; vermutlich ; zwischen ; parlament ; und ; kommission ; auch ; bleiben ; wird
+================================================================================
+20180313-0900-PLENARY-12-de_20180313-16-59-29_2, %WER 100.00 [ 35 / 35, 0 ins, 33 del, 2 sub ]
+ wir   ; werden ;  die  ; arbeitsplätze ;   im  ; ländlichen ;  raum ; nicht ; erhalten ; können ;  wenn ;  wir  ;  alle ; gelder ;  für  ; ländliche ; entwicklung ;  und  ; landwirtschaft ; kürzen ;  wir  ; werden ;  die  ; europäische ; biodiversität ; nicht ; retten ; können ;  wenn ;  wir  ;  die  ; europäische ; landwirtschaft ; nicht ; ökologisieren
+  S    ;   S    ;   D   ;       D       ;   D   ;     D      ;   D   ;   D   ;    D     ;   D    ;   D   ;   D   ;   D   ;   D    ;   D   ;     D     ;      D      ;   D   ;       D        ;   D    ;   D   ;   D    ;   D   ;      D      ;       D       ;   D   ;   D    ;   D    ;   D   ;   D   ;   D   ;      D      ;       D        ;   D   ;       D      
+vielen ;  dank  ; <eps> ;     <eps>     ; <eps> ;   <eps>    ; <eps> ; <eps> ;  <eps>   ; <eps>  ; <eps> ; <eps> ; <eps> ; <eps>  ; <eps> ;   <eps>   ;    <eps>    ; <eps> ;     <eps>      ; <eps>  ; <eps> ; <eps>  ; <eps> ;    <eps>    ;     <eps>     ; <eps> ; <eps>  ; <eps>  ; <eps> ; <eps> ; <eps> ;    <eps>    ;     <eps>      ; <eps> ;     <eps>    
+================================================================================
+20180313-0900-PLENARY-12-de_20180313-16-59-29_4, %WER 26.32 [ 5 / 19, 1 ins, 3 del, 1 sub ]
+ ich  ;  sehe ; nicht ; ein ; warum ; ein ; zugticket ; hier ; nach ; straßburg ; oder ;  nach ; brüssel ; deutlich ; mehr ; kostet ; als ; ein ; flugticket ; <eps>
+  D   ;   D   ;   =   ;  =  ;   =   ;  =  ;     =     ;  =   ;  =   ;     =     ;  =   ;   D   ;    =    ;    =     ;  =   ;   =    ;  S  ;  =  ;     =      ;   I  
+<eps> ; <eps> ; nicht ; ein ; warum ; ein ; zugticket ; hier ; nach ; straßburg ; oder ; <eps> ; brüssel ; deutlich ; mehr ; kostet ; wie ; ein ; flugticket ;   es 
+================================================================================
+20180418-0900-PLENARY-19-de_20180418-19-36-59_5, %WER 33.33 [ 3 / 9, 2 ins, 1 del, 0 sub ]
+ von  ; dieser ; vielfalt ; leben ; wir ; im ; biolandbau ; jeden ; tag ; <eps> ; <eps> 
+  D   ;   =    ;    =     ;   =   ;  =  ; =  ;     =      ;   =   ;  =  ;   I   ;   I   
+<eps> ; dieser ; vielfalt ; leben ; wir ; im ; biolandbau ; jeden ; tag ;  ich  ; möchte
+================================================================================
+20180502-0900-PLENARY-26-de_20180502-21-41-41_1, %WER 10.00 [ 2 / 20, 0 ins, 2 del, 0 sub ]
+  es  ;  ist  ; ein ; gefährlicher ; beruf ; wir ; arbeiten ; mit ; schweren ; tieren ; wir ; arbeiten ; mit ; schweren ; maschinen ; wir ; arbeiten ; an ; der ; motorsäge
+  D   ;   D   ;  =  ;      =       ;   =   ;  =  ;    =     ;  =  ;    =     ;   =    ;  =  ;    =     ;  =  ;    =     ;     =     ;  =  ;    =     ; =  ;  =  ;     =    
+<eps> ; <eps> ; ein ; gefährlicher ; beruf ; wir ; arbeiten ; mit ; schweren ; tieren ; wir ; arbeiten ; mit ; schweren ; maschinen ; wir ; arbeiten ; an ; der ; motorsäge
+================================================================================
+20180528-0900-PLENARY-20-de_20180528-20-24-57_8, %WER 100.00 [ 17 / 17, 0 ins, 15 del, 2 sub ]
+ wir   ; haben ;  die  ; böden ; nicht ;  von  ; unseren ; eltern ; geerbt ; sondern ;  wir  ; haben ;  sie  ;  von  ; unseren ; enkelkindern ; geborgt
+  S    ;   S   ;   D   ;   D   ;   D   ;   D   ;    D    ;   D    ;   D    ;    D    ;   D   ;   D   ;   D   ;   D   ;    D    ;      D       ;    D   
+vielen ;  dank ; <eps> ; <eps> ; <eps> ; <eps> ;  <eps>  ; <eps>  ; <eps>  ;  <eps>  ; <eps> ; <eps> ; <eps> ; <eps> ;  <eps>  ;    <eps>     ;  <eps> 
+================================================================================
+20180528-0900-PLENARY-20-de_20180528-20-24-57_9, %WER 100.00 [ 8 / 8, 0 ins, 6 del, 2 sub ]
+ das   ; sollte ;  das  ; oberste ; prinzip ; unserer ; politik ;  sein
+  S    ;   S    ;   D   ;    D    ;    D    ;    D    ;    D    ;   D  
+vielen ;  dank  ; <eps> ;  <eps>  ;  <eps>  ;  <eps>  ;  <eps>  ; <eps>
+================================================================================
+20180530-0900-PLENARY-27-de_20180530-20-56-55_15, %WER 0.00 [ 0 / 11, 0 ins, 0 del, 0 sub ]
+wenn ; ich ; ihren ; wortmeldungen ; folgen ; darf ; kann ; ich ; wohl ; davon ; ausgehen
+ =   ;  =  ;   =   ;       =       ;   =    ;  =   ;  =   ;  =  ;  =   ;   =   ;    =    
+wenn ; ich ; ihren ; wortmeldungen ; folgen ; darf ; kann ; ich ; wohl ; davon ; ausgehen
+================================================================================
+20180530-0900-PLENARY-27-de_20180530-20-56-55_5, %WER 66.67 [ 4 / 6, 2 ins, 2 del, 0 sub ]
+ nur  ; damit ; das ; einmal ; klargestellt ; ist ; <eps> ; <eps>
+  D   ;   D   ;  =  ;   =    ;      =       ;  =  ;   I   ;   I  
+<eps> ; <eps> ; das ; einmal ; klargestellt ; ist ;  dass ;  wir 
+================================================================================
+20180530-0900-PLENARY-27-de_20180530-20-56-55_7, %WER 0.00 [ 0 / 5, 0 ins, 0 del, 0 sub ]
+nur ; als ; grundsätzliches ; verständnis ; einmal
+ =  ;  =  ;        =        ;      =      ;   =   
+nur ; als ; grundsätzliches ; verständnis ; einmal
+================================================================================
+20180611-0900-PLENARY-11-de_20180611-18-10-02_11, %WER 16.67 [ 3 / 18, 0 ins, 2 del, 1 sub ]
+um ; dem ; besorgniserregenden ; trend ; des ; sozialdumpings ; entgegenzutreten ; haben ; wir ; den ; artikel ; sechsundsiebzig ; a ; der ; neuen ;      easa      ; verordnung ; durchgesetzt
+=  ;  =  ;          =          ;   =   ;  =  ;       =        ;        =         ;   =   ;  =  ;  =  ;    =    ;        D        ; = ;  =  ;   =   ;       S        ;     D      ;      =      
+um ; dem ; besorgniserregenden ; trend ; des ; sozialdumpings ; entgegenzutreten ; haben ; wir ; den ; artikel ;      <eps>      ; a ; der ; neuen ; easaverordnung ;   <eps>    ; durchgesetzt
+================================================================================
+20180611-0900-PLENARY-11-de_20180611-18-10-02_3, %WER 0.00 [ 0 / 24, 0 ins, 0 del, 0 sub ]
+wie ; viele ; flugstunden ; der ; pilot ; vorweisen ; kann ; oder ; ob ; er ; die ; kosten ; seiner ; ausbildung ; noch ; abfliegen ; muss ; egal ; ob ; er ; müde ; oder ; krank ; ist
+ =  ;   =   ;      =      ;  =  ;   =   ;     =     ;  =   ;  =   ; =  ; =  ;  =  ;   =    ;   =    ;     =      ;  =   ;     =     ;  =   ;  =   ; =  ; =  ;  =   ;  =   ;   =   ;  = 
+wie ; viele ; flugstunden ; der ; pilot ; vorweisen ; kann ; oder ; ob ; er ; die ; kosten ; seiner ; ausbildung ; noch ; abfliegen ; muss ; egal ; ob ; er ; müde ; oder ; krank ; ist
+================================================================================
+20180611-0900-PLENARY-11-de_20180611-18-10-02_5, %WER 8.33 [ 1 / 12, 0 ins, 1 del, 0 sub ]
+ und  ; nirgendwo ; ist ; es ; sicherer ; als ; hier ; bei ; uns ; in ; der ; eu
+  D   ;     =     ;  =  ; =  ;    =     ;  =  ;  =   ;  =  ;  =  ; =  ;  =  ; = 
+<eps> ; nirgendwo ; ist ; es ; sicherer ; als ; hier ; bei ; uns ; in ; der ; eu
+================================================================================
+20180611-0900-PLENARY-de_20180611-18-10-02_0, %WER 50.00 [ 3 / 6, 2 ins, 1 del, 0 sub ]
+<eps>  ; <eps> ; herr ; präsident ; liebe ; kolleginnen ; und ; kollegen
+  I    ;   I   ;  =   ;     =     ;   =   ;      =      ;  =  ;    D    
+vielen ;  dank ; herr ; präsident ; liebe ; kolleginnen ; und ;  <eps>  
+================================================================================
+20180611-0900-PLENARY-de_20180611-18-10-02_1, %WER 14.29 [ 2 / 14, 0 ins, 1 del, 1 sub ]
+sie ; alle ; fliegen ; als ; mitglieder ; dieses ; hauses ; wahrscheinlich ; deutlich ; häufiger ; als ; der ;           eu          ; durchschnittsbürger
+ =  ;  =   ;    =    ;  =  ;     =      ;   =    ;   =    ;       =        ;    =     ;    =     ;  =  ;  =  ;           S           ;          D         
+sie ; alle ; fliegen ; als ; mitglieder ; dieses ; hauses ; wahrscheinlich ; deutlich ; häufiger ; als ; der ; eudurchschnittsbürger ;        <eps>       
+================================================================================
+20180611-0900-PLENARY-de_20180611-18-10-02_14, %WER 23.08 [ 3 / 13, 0 ins, 2 del, 1 sub ]
+wir ; brauchen ; mehr ; internationale ;   präsenz   ;  der  ;  easa ; um ; die ; sicherheit ; weltweit ; zu ; verbessern
+ =  ;    =     ;  =   ;       =        ;      S      ;   D   ;   D   ; =  ;  =  ;     =      ;    =     ; =  ;     =     
+wir ; brauchen ; mehr ; internationale ; präsenzcasa ; <eps> ; <eps> ; um ; die ; sicherheit ; weltweit ; zu ; verbessern
+================================================================================
+20180611-0900-PLENARY-de_20180611-18-10-02_8, %WER 0.00 [ 0 / 19, 0 ins, 0 del, 0 sub ]
+das ; führt ; langfristig ; immer ; zu ; schlechteren ; dienstleistungen ; und ; davon ; sind ; wir ; überzeugt ; das ; ist ; nicht ; gut ; für ; die ; sicherheit
+ =  ;   =   ;      =      ;   =   ; =  ;      =       ;        =         ;  =  ;   =   ;  =   ;  =  ;     =     ;  =  ;  =  ;   =   ;  =  ;  =  ;  =  ;     =     
+das ; führt ; langfristig ; immer ; zu ; schlechteren ; dienstleistungen ; und ; davon ; sind ; wir ; überzeugt ; das ; ist ; nicht ; gut ; für ; die ; sicherheit
+================================================================================
+20180614-0900-PLENARY-3-de_20180614-09-20-37_16, %WER 26.67 [ 4 / 15, 1 ins, 3 del, 0 sub ]
+ wir  ; müssen ; sehen ; dass ; europa ; für ; die ; meisten ; bürger ; tatsächlich ; gleichgesetzt ; wird ; mit ; ihrer ; zukunft ; <eps>
+  D   ;   D    ;   D   ;  =   ;   =    ;  =  ;  =  ;    =    ;   =    ;      =      ;       =       ;  =   ;  =  ;   =   ;    =    ;   I  
+<eps> ; <eps>  ; <eps> ; dass ; europa ; für ; die ; meisten ; bürger ; tatsächlich ; gleichgesetzt ; wird ; mit ; ihrer ; zukunft ;  und 
+================================================================================
+20180614-0900-PLENARY-3-de_20180614-09-20-37_21, %WER 37.50 [ 3 / 8, 0 ins, 3 del, 0 sub ]
+ wir  ; dürfen ; nicht ; wasser ; predigen ; und ; wein ; trinken
+  D   ;   D    ;   D   ;   =    ;    =     ;  =  ;  =   ;    =   
+<eps> ; <eps>  ; <eps> ; wasser ; predigen ; und ; wein ; trinken
+================================================================================
+20180614-0900-PLENARY-3-de_20180614-09-20-37_7, %WER 100.00 [ 12 / 12, 0 ins, 10 del, 2 sub ]
+ aber  ; wenn ;   es  ; darum ;  geht ; konkrete ; probleme ;   zu  ; lösen ;  dann ; versagen ;  sie 
+  S    ;  S   ;   D   ;   D   ;   D   ;    D     ;    D     ;   D   ;   D   ;   D   ;    D     ;   D  
+vielen ; dank ; <eps> ; <eps> ; <eps> ;  <eps>   ;  <eps>   ; <eps> ; <eps> ; <eps> ;  <eps>   ; <eps>
+================================================================================
+20180614-0900-PLENARY-de_20180614-09-20-37_11, %WER 9.09 [ 2 / 22, 0 ins, 0 del, 2 sub ]
+die ; mitgliedstaaten ; dürfen ; nicht ; die ; möglichkeit ; haben ; den ; europäischen ; staatsanwalt ; daran ; zu ; hindern ; in ; ihren ; regionen ; ganz ; gezielt ; und ; systematisch ; korruptionsfällen ; nachzugehen
+ =  ;        =        ;   =    ;   =   ;  =  ;      =      ;   =   ;  =  ;      =       ;      =       ;   =   ; =  ;    =    ; =  ;   S   ;    S     ;  =   ;    =    ;  =  ;      =       ;         =         ;      =     
+die ; mitgliedstaaten ; dürfen ; nicht ; die ; möglichkeit ; haben ; den ; europäischen ; staatsanwalt ; daran ; zu ; hindern ; in ; ihrer ;  region  ; ganz ; gezielt ; und ; systematisch ; korruptionsfällen ; nachzugehen
+================================================================================
+20180614-0900-PLENARY-de_20180614-09-20-37_2, %WER 40.00 [ 4 / 10, 3 ins, 0 del, 1 sub ]
+die ; mitgliedstaaten ; wollen ; natürlich ; nicht ; angeprangert ; werden ; das ; verstehe ; ich ; <eps> ; <eps> ; <eps> 
+ =  ;        =        ;   =    ;     =     ;   =   ;      S       ;   =    ;  =  ;    =     ;  =  ;   I   ;   I   ;   I   
+die ; mitgliedstaaten ; wollen ; natürlich ; nicht ; angepangert  ; werden ; das ; verstehe ; ich ;  aber ;  die  ; bürger
+================================================================================
+20180614-0900-PLENARY-de_20180614-09-20-37_21, %WER 37.50 [ 3 / 8, 0 ins, 3 del, 0 sub ]
+ wir  ; dürfen ; nicht ; wasser ; predigen ; und ; wein ; trinken
+  D   ;   D    ;   D   ;   =    ;    =     ;  =  ;  =   ;    =   
+<eps> ; <eps>  ; <eps> ; wasser ; predigen ; und ; wein ; trinken
+================================================================================
+20180614-0900-PLENARY-de_20180614-09-20-37_4, %WER 13.04 [ 3 / 23, 0 ins, 0 del, 3 sub ]
+sie ; sehen ; wie ; groß ; der ; schaden ; ist ; der ; ihnen ; letzten ; endes ; als ;  steuerzahler ; zugemutet ; wird ; und ; sie ; wollen ; dass ; hier ;   abhilfe   ; geschaffen ; wird
+ =  ;   =   ;  =  ;  =   ;  =  ;    =    ;  =  ;  =  ;   =   ;    =    ;   =   ;  =  ;       S       ;     =     ;  =   ;  =  ;  =  ;   =    ;  =   ;  =   ;      S      ;     S      ;  =  
+sie ; sehen ; wie ; groß ; der ; schaden ; ist ; der ; ihnen ; letzten ; endes ; als ; steuerzahlern ; zugemutet ; wird ; und ; sie ; wollen ; dass ; hier ; abschaffung ; getroffen  ; wird
+================================================================================
+20180704-0900-PLENARY-de_20180704-16-11-47_2, %WER 13.33 [ 2 / 15, 0 ins, 1 del, 1 sub ]
+diese ; vorschau ; baut ; auf ; annahmen ; auf ; die ; sehr ;  sehr ; positiv ; sind ; meiner ; meinung ; nach ; unrealistisch
+  S   ;    =     ;  =   ;  =  ;    =     ;  =  ;  =  ;  =   ;   D   ;    =    ;  =   ;   =    ;    =    ;  =   ;       =      
+ die  ; vorschau ; baut ; auf ; annahmen ; auf ; die ; sehr ; <eps> ; positiv ; sind ; meiner ; meinung ; nach ; unrealistisch
+================================================================================
+20180912-0900-PLENARY-de_20180912-20-47-17_3, %WER 23.53 [ 4 / 17, 0 ins, 4 del, 0 sub ]
+  es  ;  muss ; möglich ;  sein ; gewisse ; antibiotika ; nur ; für ; die ; humanmedizin ; zuzulassen ; und ; in ; der ; tiermast ; zu ; verbieten
+  D   ;   D   ;    D    ;   D   ;    =    ;      =      ;  =  ;  =  ;  =  ;      =       ;     =      ;  =  ; =  ;  =  ;    =     ; =  ;     =    
+<eps> ; <eps> ;  <eps>  ; <eps> ; gewisse ; antibiotika ; nur ; für ; die ; humanmedizin ; zuzulassen ; und ; in ; der ; tiermast ; zu ; verbieten
+================================================================================
+20180912-0900-PLENARY-de_20180912-20-47-17_4, %WER 0.00 [ 0 / 19, 0 ins, 0 del, 0 sub ]
+gleichzeitig ; muss ; uns ; aber ; bewusst ; sein ; dass ; diese ; keime ; mittels ; tiertransporten ; lebendtiertransporten ; quer ; durch ; die ; europäische ; union ; verbreitet ; werden
+     =       ;  =   ;  =  ;  =   ;    =    ;  =   ;  =   ;   =   ;   =   ;    =    ;        =        ;           =           ;  =   ;   =   ;  =  ;      =      ;   =   ;     =      ;   =   
+gleichzeitig ; muss ; uns ; aber ; bewusst ; sein ; dass ; diese ; keime ; mittels ; tiertransporten ; lebendtiertransporten ; quer ; durch ; die ; europäische ; union ; verbreitet ; werden
+================================================================================
+20181022-0900-PLENARY-de_20181022-19-12-45_16, %WER 100.00 [ 17 / 17, 0 ins, 15 del, 2 sub ]
+damit  ; wollen ;  wir  ;  auch ; gewährleisten ;  dass ;  wir  ; innerhalb ;  der  ;   im  ; vertrag ; festgelegten ; fristen ;  eine ; einigung ; erzielen ; können
+  S    ;   S    ;   D   ;   D   ;       D       ;   D   ;   D   ;     D     ;   D   ;   D   ;    D    ;      D       ;    D    ;   D   ;    D     ;    D     ;   D   
+vielen ;  dank  ; <eps> ; <eps> ;     <eps>     ; <eps> ; <eps> ;   <eps>   ; <eps> ; <eps> ;  <eps>  ;    <eps>     ;  <eps>  ; <eps> ;  <eps>   ;  <eps>   ; <eps> 
+================================================================================
+20181022-0900-PLENARY-de_20181022-20-26-33_5, %WER 3.45 [ 1 / 29, 1 ins, 0 del, 0 sub ]
+und ; ich ; glaube ; auch ; aus ; der ; erfahrung ; sprechen ; zu ; können ; dass ; es ; notwendig ; sein ; wird ; über ; die ; eine ; seite ; der ; kosten ; und ; die ; andere ; seite ; der ; investitionen ; zu ; sprechen ; <eps>
+ =  ;  =  ;   =    ;  =   ;  =  ;  =  ;     =     ;    =     ; =  ;   =    ;  =   ; =  ;     =     ;  =   ;  =   ;  =   ;  =  ;  =   ;   =   ;  =  ;   =    ;  =  ;  =  ;   =    ;   =   ;  =  ;       =       ; =  ;    =     ;   I  
+und ; ich ; glaube ; auch ; aus ; der ; erfahrung ; sprechen ; zu ; können ; dass ; es ; notwendig ; sein ; wird ; über ; die ; eine ; seite ; der ; kosten ; und ; die ; andere ; seite ; der ; investitionen ; zu ; sprechen ;  und 

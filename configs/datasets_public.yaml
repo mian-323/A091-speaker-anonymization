@@ -1,0 +1,12 @@
+en:
+  - name: libri_test
+    data: libri
+    set: test
+    enrolls: [ enrolls ]
+    trials: [ trials_f ]
+de:
+  - name: vox-de_test
+    data: vox-de
+    set: test
+    enrolls: [ enrolls ]
+    trials: [ trials_f, trials_m ]

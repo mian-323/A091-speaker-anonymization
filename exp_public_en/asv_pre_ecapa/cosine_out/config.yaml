@@ -1,0 +1,10 @@
+model_dir: ./models/asv_pre_ecapa
+vec_type: ecapa
+evaluation:
+  results_dir: 
+    ./exp_public_en/asv_pre_ecapa
+  distance: cosine
+  plda:
+    model_dir:
+    train_data_dir:
+    anon:

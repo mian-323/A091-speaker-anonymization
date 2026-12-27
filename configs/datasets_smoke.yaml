@@ -1,0 +1,6 @@
+en:
+  - name: smoke
+    data: smoke
+    set: test
+    enrolls: [ enrolls ]
+    trials: [ trials_f ]

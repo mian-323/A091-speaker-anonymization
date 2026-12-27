@@ -1,0 +1,14 @@
+---- Time: 09-12-26_13:45 ----
+
+---- ASV results ----
+  dataset split gender enrollment     trial     EER
+0  vox-de  test      f   original  original   5.000
+1  vox-de  test      f   original      anon  55.000
+2  vox-de  test      f       anon      anon  50.313
+3  vox-de  test      m   original  original  10.000
+4  vox-de  test      m   original      anon  55.625
+5  vox-de  test      m       anon      anon  45.000
+---- ASR results ----
+  dataset split       asr     WER
+0  vox-de  test  original  18.599
+1  vox-de  test      anon  29.728

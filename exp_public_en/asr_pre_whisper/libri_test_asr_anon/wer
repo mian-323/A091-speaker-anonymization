@@ -1,0 +1,611 @@
+%WER 6.90 [ 145 / 2100, 14 ins, 24 del, 107 sub ]
+%SER 61.67 [ 74 / 120 ]
+Scored 120 sentences, 0 not present in hyp.
+================================================================================
+ALIGNMENTS
+
+Format:
+<utterance-id>, WER DETAILS
+<eps> ; reference  ; on ; the ; first ;  line
+  I   ;     S      ; =  ;  =  ;   S   ;   D  
+ and  ; hypothesis ; on ; the ; third ; <eps>
+================================================================================
+1089-134686-0008, %WER 20.00 [ 3 / 15, 1 ins, 0 del, 2 sub ]
+the ; chaos ; in ; which ; his ; ardour ; extinguished ; itself ; was ; a ; cold ; indifferent ;   <eps>   ; knowledge ; of ; himself
+ =  ;   =   ; =  ;   =   ;  =  ;   S    ;      =       ;   =    ;  =  ; = ;  =   ;      S      ;     I     ;     =     ; =  ;    =   
+the ; chaos ; in ; which ; his ; ardor  ; extinguished ; itself ; was ; a ; cold ;     and     ; different ; knowledge ; of ; himself
+================================================================================
+1089-134686-0009, %WER 3.70 [ 1 / 27, 0 ins, 0 del, 1 sub ]
+at ; most ; by ; an ; alms ; given ; to ; a ; beggar ; whose ; blessing ; he ; fled ; from ; he ; might ; hope ; wearily ; to ; win ; for ; himself ; some ; measure ; of ;  actual ; grace
+=  ;  =   ; =  ; =  ;  =   ;   =   ; =  ; = ;   =    ;   =   ;    =     ; =  ;  =   ;  =   ; =  ;   =   ;  =   ;    =    ; =  ;  =  ;  =  ;    =    ;  =   ;    =    ; =  ;    S    ;   =  
+at ; most ; by ; an ; alms ; given ; to ; a ; beggar ; whose ; blessing ; he ; fled ; from ; he ; might ; hope ; wearily ; to ; win ; for ; himself ; some ; measure ; of ; factual ; grace
+================================================================================
+1089-134686-0010, %WER 7.14 [ 1 / 14, 0 ins, 0 del, 1 sub ]
+well ; now ; ennis ; i ; declare ; you ; have ; a ; head ; and ; so ; has ; my ; stick
+ =   ;  =  ;   S   ; = ;    =    ;  =  ;  =   ; = ;  =   ;  =  ; =  ;  =  ; =  ;   =  
+well ; now ; enies ; i ; declare ; you ; have ; a ; head ; and ; so ; has ; my ; stick
+================================================================================
+1089-134686-0011, %WER 0.00 [ 0 / 39, 0 ins, 0 del, 0 sub ]
+on ; saturday ; mornings ; when ; the ; sodality ; met ; in ; the ; chapel ; to ; recite ; the ; little ; office ; his ; place ; was ; a ; cushioned ; kneeling ; desk ; at ; the ; right ; of ; the ; altar ; from ; which ; he ; led ; his ; wing ; of ; boys ; through ; the ; responses
+=  ;    =     ;    =     ;  =   ;  =  ;    =     ;  =  ; =  ;  =  ;   =    ; =  ;   =    ;  =  ;   =    ;   =    ;  =  ;   =   ;  =  ; = ;     =     ;    =     ;  =   ; =  ;  =  ;   =   ; =  ;  =  ;   =   ;  =   ;   =   ; =  ;  =  ;  =  ;  =   ; =  ;  =   ;    =    ;  =  ;     =    
+on ; saturday ; mornings ; when ; the ; sodality ; met ; in ; the ; chapel ; to ; recite ; the ; little ; office ; his ; place ; was ; a ; cushioned ; kneeling ; desk ; at ; the ; right ; of ; the ; altar ; from ; which ; he ; led ; his ; wing ; of ; boys ; through ; the ; responses
+================================================================================
+1089-134686-0012, %WER 3.57 [ 1 / 28, 0 ins, 1 del, 0 sub ]
+her ; eyes ; seemed ; to ; regard ; him ; with ; mild ; pity ; her ; holiness ;   a   ; strange ; light ; glowing ; faintly ; upon ; her ; frail ; flesh ; did ; not ; humiliate ; the ; sinner ; who ; approached ; her
+ =  ;  =   ;   =    ; =  ;   =    ;  =  ;  =   ;  =   ;  =   ;  =  ;    =     ;   D   ;    =    ;   =   ;    =    ;    =    ;  =   ;  =  ;   =   ;   =   ;  =  ;  =  ;     =     ;  =  ;   =    ;  =  ;     =      ;  = 
+her ; eyes ; seemed ; to ; regard ; him ; with ; mild ; pity ; her ; holiness ; <eps> ; strange ; light ; glowing ; faintly ; upon ; her ; frail ; flesh ; did ; not ; humiliate ; the ; sinner ; who ; approached ; her
+================================================================================
+1089-134686-0013, %WER 0.00 [ 0 / 25, 0 ins, 0 del, 0 sub ]
+if ; ever ; he ; was ; impelled ; to ; cast ; sin ; from ; him ; and ; to ; repent ; the ; impulse ; that ; moved ; him ; was ; the ; wish ; to ; be ; her ; knight
+=  ;  =   ; =  ;  =  ;    =     ; =  ;  =   ;  =  ;  =   ;  =  ;  =  ; =  ;   =    ;  =  ;    =    ;  =   ;   =   ;  =  ;  =  ;  =  ;  =   ; =  ; =  ;  =  ;   =   
+if ; ever ; he ; was ; impelled ; to ; cast ; sin ; from ; him ; and ; to ; repent ; the ; impulse ; that ; moved ; him ; was ; the ; wish ; to ; be ; her ; knight
+================================================================================
+1089-134686-0014, %WER 12.50 [ 1 / 8, 1 ins, 0 del, 0 sub ]
+he ; tried ; to ; think ; how ; it ; could ; be ; <eps>
+=  ;   =   ; =  ;   =   ;  =  ; =  ;   =   ; =  ;   I  
+he ; tried ; to ; think ; how ; it ; could ; be ; asked
+================================================================================
+1089-134686-0015, %WER 7.14 [ 1 / 14, 0 ins, 0 del, 1 sub ]
+but ; the ; dusk ; deepening ; in ; the ; schoolroom ; covered ; over ; his ; thoughts ; the ; bell ; rang
+ =  ;  =  ;  S   ;     =     ; =  ;  =  ;     =      ;    =    ;  =   ;  =  ;    =     ;  =  ;  =   ;  =  
+but ; the ; dust ; deepening ; in ; the ; schoolroom ; covered ; over ; his ; thoughts ; the ; bell ; rang
+================================================================================
+1089-134686-0016, %WER 10.00 [ 1 / 10, 0 ins, 0 del, 1 sub ]
+then ; you ; can ; ask ; him ; questions ; on ; the ; catechism ; dedalus 
+ =   ;  =  ;  =  ;  =  ;  =  ;     =     ; =  ;  =  ;     =     ;    S    
+then ; you ; can ; ask ; him ; questions ; on ; the ; catechism ; daedalus
+================================================================================
+1089-134686-0017, %WER 0.00 [ 0 / 24, 0 ins, 0 del, 0 sub ]
+stephen ; leaning ; back ; and ; drawing ; idly ; on ; his ; scribbler ; listened ; to ; the ; talk ; about ; him ; which ; heron ; checked ; from ; time ; to ; time ; by ; saying
+   =    ;    =    ;  =   ;  =  ;    =    ;  =   ; =  ;  =  ;     =     ;    =     ; =  ;  =  ;  =   ;   =   ;  =  ;   =   ;   =   ;    =    ;  =   ;  =   ; =  ;  =   ; =  ;   =   
+stephen ; leaning ; back ; and ; drawing ; idly ; on ; his ; scribbler ; listened ; to ; the ; talk ; about ; him ; which ; heron ; checked ; from ; time ; to ; time ; by ; saying
+================================================================================
+1089-134686-0019, %WER 5.13 [ 2 / 39, 1 ins, 0 del, 1 sub ]
+the ; sentence ; of ; saint ; james ; which ; says ; that ; he ; who ; offends ; against ; one ; commandment ; becomes ; guilty ; of ; all ; had ; seemed ; to ; him ; first ; a ; swollen ; phrase ; until ; he ; had ; begun ; to ; grope ; in ; the ; darkness ; of ; his ; own ; state ; <eps>
+ =  ;    =     ; =  ;   S   ;   =   ;   =   ;  =   ;  =   ; =  ;  =  ;    =    ;    =    ;  =  ;      =      ;    =    ;   =    ; =  ;  =  ;  =  ;   =    ; =  ;  =  ;   =   ; = ;    =    ;   =    ;   =   ; =  ;  =  ;   =   ; =  ;   =   ; =  ;  =  ;    =     ; =  ;  =  ;  =  ;   =   ;   I  
+the ; sentence ; of ;   st  ; james ; which ; says ; that ; he ; who ; offends ; against ; one ; commandment ; becomes ; guilty ; of ; all ; had ; seemed ; to ; him ; first ; a ; swollen ; phrase ; until ; he ; had ; begun ; to ; grope ; in ; the ; darkness ; of ; his ; own ; state ;  and 
+================================================================================
+1089-134686-0021, %WER 0.00 [ 0 / 17, 0 ins, 0 del, 0 sub ]
+if ; a ; layman ; in ; giving ; baptism ; pour ; the ; water ; before ; saying ; the ; words ; is ; the ; child ; baptized
+=  ; = ;   =    ; =  ;   =    ;    =    ;  =   ;  =  ;   =   ;   =    ;   =    ;  =  ;   =   ; =  ;  =  ;   =   ;    =    
+if ; a ; layman ; in ; giving ; baptism ; pour ; the ; water ; before ; saying ; the ; words ; is ; the ; child ; baptized
+================================================================================
+1188-133604-0012, %WER 2.63 [ 1 / 38, 0 ins, 0 del, 1 sub ]
+it ; may ; be ; that ; a ; great ; colorist ; will ; use ; his ; utmost ; force ; of ; color ; as ; a ; singer ; his ; full ; power ; of ; voice ; but ; loud ; or ; low ; the ; virtue ; is ; in ; both ; cases ; always ; in ; refinement ; never ; in ; loudness
+=  ;  =  ; =  ;  =   ; = ;   =   ;    =     ;  =   ;  =  ;  =  ;   =    ;   =   ; =  ;   =   ; =  ; = ;   =    ;  =  ;  =   ;   =   ; =  ;   =   ;  S  ;  =   ; =  ;  =  ;  =  ;   =    ; =  ; =  ;  =   ;   =   ;   =    ; =  ;     =      ;   =   ; =  ;    =    
+it ; may ; be ; that ; a ; great ; colorist ; will ; use ; his ; utmost ; force ; of ; color ; as ; a ; singer ; his ; full ; power ; of ; voice ; yet ; loud ; or ; low ; the ; virtue ; is ; in ; both ; cases ; always ; in ; refinement ; never ; in ; loudness
+================================================================================
+1188-133604-0013, %WER 0.00 [ 0 / 8, 0 ins, 0 del, 0 sub ]
+it ; must ; remember ; be ; one ; or ; the ; other
+=  ;  =   ;    =     ; =  ;  =  ; =  ;  =  ;   =  
+it ; must ; remember ; be ; one ; or ; the ; other
+================================================================================
+1188-133604-0014, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+do ; not ; therefore ; think ; that ; the ; gothic ; school ; is ; an ; easy ; one
+=  ;  =  ;     =     ;   =   ;  =   ;  =  ;   =    ;   =    ; =  ; =  ;  =   ;  = 
+do ; not ; therefore ; think ; that ; the ; gothic ; school ; is ; an ; easy ; one
+================================================================================
+1188-133604-0017, %WER 0.00 [ 0 / 15, 0 ins, 0 del, 0 sub ]
+that ; a ; style ; is ; restrained ; or ; severe ; does ; not ; mean ; that ; it ; is ; also ; erroneous
+ =   ; = ;   =   ; =  ;     =      ; =  ;   =    ;  =   ;  =  ;  =   ;  =   ; =  ; =  ;  =   ;     =    
+that ; a ; style ; is ; restrained ; or ; severe ; does ; not ; mean ; that ; it ; is ; also ; erroneous
+================================================================================
+1188-133604-0018, %WER 0.00 [ 0 / 33, 0 ins, 0 del, 0 sub ]
+in ; all ; early ; gothic ; art ; indeed ; you ; will ; find ; failure ; of ; this ; kind ; especially ; distortion ; and ; rigidity ; which ; are ; in ; many ; respects ; painfully ; to ; be ; compared ; with ; the ; splendid ; repose ; of ; classic ; art
+=  ;  =  ;   =   ;   =    ;  =  ;   =    ;  =  ;  =   ;  =   ;    =    ; =  ;  =   ;  =   ;     =      ;     =      ;  =  ;    =     ;   =   ;  =  ; =  ;  =   ;    =     ;     =     ; =  ; =  ;    =     ;  =   ;  =  ;    =     ;   =    ; =  ;    =    ;  = 
+in ; all ; early ; gothic ; art ; indeed ; you ; will ; find ; failure ; of ; this ; kind ; especially ; distortion ; and ; rigidity ; which ; are ; in ; many ; respects ; painfully ; to ; be ; compared ; with ; the ; splendid ; repose ; of ; classic ; art
+================================================================================
+1188-133604-0019, %WER 15.62 [ 5 / 32, 0 ins, 1 del, 4 sub ]
+the ; large ; letter ; contains ; indeed ; entirely ; feeble ; and ;   ill    ; drawn ; figures ; that ; is ; merely ; childish ; and ; failing ; work ; of ; an ; inferior ; hand ; it ; is ; not ; characteristic ; of ; gothic ; or ; any ; other ; school
+ =  ;   S   ;   =    ;    =     ;   =    ;    =     ;   =    ;  =  ;    S     ;   D   ;    =    ;  S   ; =  ;   =    ;    =     ;  =  ;    =    ;  =   ; =  ; =  ;    =     ;  =   ; =  ; =  ;  =  ;       =        ; =  ;   S    ; =  ;  =  ;   =   ;   =   
+the ; lords ; letter ; contains ; indeed ; entirely ; feeble ; and ; illdrawn ; <eps> ; figures ;  it  ; is ; merely ; childish ; and ; failing ; work ; of ; an ; inferior ; hand ; it ; is ; not ; characteristic ; of ; goffet ; or ; any ; other ; school
+================================================================================
+1188-133604-0020, %WER 0.00 [ 0 / 25, 0 ins, 0 del, 0 sub ]
+but ; observe ; you ; can ; only ; do ; this ; on ; one ; condition ; that ; of ; striving ; also ; to ; create ; in ; reality ; the ; beauty ; which ; you ; seek ; in ; imagination
+ =  ;    =    ;  =  ;  =  ;  =   ; =  ;  =   ; =  ;  =  ;     =     ;  =   ; =  ;    =     ;  =   ; =  ;   =    ; =  ;    =    ;  =  ;   =    ;   =   ;  =  ;  =   ; =  ;      =     
+but ; observe ; you ; can ; only ; do ; this ; on ; one ; condition ; that ; of ; striving ; also ; to ; create ; in ; reality ; the ; beauty ; which ; you ; seek ; in ; imagination
+================================================================================
+1188-133604-0021, %WER 0.00 [ 0 / 36, 0 ins, 0 del, 0 sub ]
+it ; will ; be ; wholly ; impossible ; for ; you ; to ; retain ; the ; tranquillity ; of ; temper ; and ; felicity ; of ; faith ; necessary ; for ; noble ; purist ; painting ; unless ; you ; are ; actively ; engaged ; in ; promoting ; the ; felicity ; and ; peace ; of ; practical ; life
+=  ;  =   ; =  ;   =    ;     =      ;  =  ;  =  ; =  ;   =    ;  =  ;      =       ; =  ;   =    ;  =  ;    =     ; =  ;   =   ;     =     ;  =  ;   =   ;   =    ;    =     ;   =    ;  =  ;  =  ;    =     ;    =    ; =  ;     =     ;  =  ;    =     ;  =  ;   =   ; =  ;     =     ;  =  
+it ; will ; be ; wholly ; impossible ; for ; you ; to ; retain ; the ; tranquillity ; of ; temper ; and ; felicity ; of ; faith ; necessary ; for ; noble ; purist ; painting ; unless ; you ; are ; actively ; engaged ; in ; promoting ; the ; felicity ; and ; peace ; of ; practical ; life
+================================================================================
+1188-133604-0022, %WER 0.00 [ 0 / 29, 0 ins, 0 del, 0 sub ]
+you ; must ; look ; at ; him ; in ; the ; face ; fight ; him ; conquer ; him ; with ; what ; scathe ; you ; may ; you ; need ; not ; think ; to ; keep ; out ; of ; the ; way ; of ; him
+ =  ;  =   ;  =   ; =  ;  =  ; =  ;  =  ;  =   ;   =   ;  =  ;    =    ;  =  ;  =   ;  =   ;   =    ;  =  ;  =  ;  =  ;  =   ;  =  ;   =   ; =  ;  =   ;  =  ; =  ;  =  ;  =  ; =  ;  = 
+you ; must ; look ; at ; him ; in ; the ; face ; fight ; him ; conquer ; him ; with ; what ; scathe ; you ; may ; you ; need ; not ; think ; to ; keep ; out ; of ; the ; way ; of ; him
+================================================================================
+1188-133604-0025, %WER 8.70 [ 2 / 23, 0 ins, 1 del, 1 sub ]
+you ; know ;  i  ;  have ; just ; been ; telling ; you ; how ; this ; school ; of ; materialism ; and ; clay ; involved ; itself ; at ; last ; in ; cloud ; and ; fire
+ =  ;  =   ;  S  ;   D   ;  =   ;  =   ;    =    ;  =  ;  =  ;  =   ;   =    ; =  ;      =      ;  =  ;  =   ;    =     ;   =    ; =  ;  =   ; =  ;   =   ;  =  ;  =  
+you ; know ; ive ; <eps> ; just ; been ; telling ; you ; how ; this ; school ; of ; materialism ; and ; clay ; involved ; itself ; at ; last ; in ; cloud ; and ; fire
+================================================================================
+1188-133604-0027, %WER 4.17 [ 1 / 24, 0 ins, 0 del, 1 sub ]
+now ; here ; is ; raphael ; exactly ; between ; the ; two ; trees ; still ; drawn ; leaf ; by ; leaf ; wholly ; formal ; but  ; beautiful ; mist ; coming ; gradually ; into ; the ; distance
+ =  ;  =   ; =  ;    =    ;    =    ;    =    ;  =  ;  =  ;   =   ;   =   ;   =   ;  =   ; =  ;  =   ;   =    ;   =    ;  S   ;     =     ;  =   ;   =    ;     =     ;  =   ;  =  ;    =    
+now ; here ; is ; raphael ; exactly ; between ; the ; two ; trees ; still ; drawn ; leaf ; by ; leaf ; wholly ; formal ; that ; beautiful ; mist ; coming ; gradually ; into ; the ; distance
+================================================================================
+1188-133604-0029, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+only ; there ; are ; two ; sorts ; of ; cloud ; and ; fire
+ =   ;   =   ;  =  ;  =  ;   =   ; =  ;   =   ;  =  ;  =  
+only ; there ; are ; two ; sorts ; of ; cloud ; and ; fire
+================================================================================
+121-121726-0008, %WER 42.86 [ 3 / 7, 0 ins, 0 del, 3 sub ]
+  hose  ; mans ; excuse ; for ; wetting ; the ; walk
+   S    ;  S   ;   =    ;  =  ;    =    ;  =  ;  S  
+horrors ; the  ; excuse ; for ; wetting ; the ; wall
+================================================================================
+121-121726-0009, %WER 7.14 [ 1 / 14, 0 ins, 0 del, 1 sub ]
+hotel ; a ; place ; where ; a ; guest ; often ; gives ; up ; good ; dollars ; for ; poor ; quarters
+  =   ; = ;   =   ;   =   ; = ;   =   ;   =   ;   =   ; =  ;  =   ;    =    ;  =  ;  =   ;    S    
+hotel ; a ; place ; where ; a ; guest ; often ; gives ; up ; good ; dollars ; for ; poor ; cordish 
+================================================================================
+121-121726-0010, %WER 11.11 [ 2 / 18, 1 ins, 0 del, 1 sub ]
+housecleaning ;  <eps>   ; a ; domestic ; upheaval ; that ; makes ; it ; easy ; for ; the ; government ; to ; enlist ; all ; the ; soldiers ; it ; needs
+      S       ;    I     ; = ;    =     ;    =     ;  =   ;   =   ; =  ;  =   ;  =  ;  =  ;     =      ; =  ;   =    ;  =  ;  =  ;    =     ; =  ;   =  
+    house     ; cleaning ; a ; domestic ; upheaval ; that ; makes ; it ; easy ; for ; the ; government ; to ; enlist ; all ; the ; soldiers ; it ; needs
+================================================================================
+121-121726-0011, %WER 14.29 [ 1 / 7, 0 ins, 1 del, 0 sub ]
+husband ; the ; next ; thing ; to ; a ; wife
+   D    ;  =  ;  =   ;   =   ; =  ; = ;  =  
+ <eps>  ; the ; next ; thing ; to ; a ; wife
+================================================================================
+121-121726-0012, %WER 20.00 [ 1 / 5, 0 ins, 0 del, 1 sub ]
+hussy ; woman ; and ; bond ; tie
+  =   ;   =   ;  =  ;  =   ;  S 
+hussy ; woman ; and ; bond ; taj
+================================================================================
+121-121726-0013, %WER 25.00 [ 1 / 4, 0 ins, 0 del, 1 sub ]
+tied ; to ; a ; woman
+ S   ; =  ; = ;   =  
+tie  ; to ; a ; woman
+================================================================================
+121-121726-0014, %WER 75.00 [ 3 / 4, 1 ins, 1 del, 1 sub ]
+hypocrite ; a ; horse ; dealer ; <eps>
+    D     ; = ;   =   ;   S    ;   I  
+  <eps>   ; a ; horse ;   he   ;  has 
+================================================================================
+121-123859-0003, %WER 20.00 [ 4 / 20, 2 ins, 1 del, 1 sub ]
+love ; is ; a ; babe ; then ; might ; i ; not ; say ; so ;   to  ; give ; full ; growth ; to ; that ; which ; still ; <eps>  ; doth ; grow ; <eps>
+ =   ; =  ; = ;  =   ;  =   ;   =   ; = ;  =  ;  =  ; =  ;   D   ;  =   ;  =   ;   =    ; =  ;  =   ;   =   ;   S   ;   I    ;  =   ;  =   ;   I  
+love ; is ; a ; babe ; then ; might ; i ; not ; say ; so ; <eps> ; give ; full ; growth ; to ; that ; which ;   is  ; filled ; doth ; grow ;   it 
+================================================================================
+121-123859-0004, %WER 5.88 [ 1 / 17, 0 ins, 0 del, 1 sub ]
+so ; i ; return ; rebukd ; to ; my ; content ; and ; gain ; by ; ill ; thrice ; more ; than ; i ; have ; spent
+=  ; = ;   =    ;   S    ; =  ; =  ;    =    ;  =  ;  =   ; =  ;  =  ;   =    ;  =   ;  =   ; = ;  =   ;   =  
+so ; i ; return ; rebuke ; to ; my ; content ; and ; gain ; by ; ill ; thrice ; more ; than ; i ; have ; spent
+================================================================================
+121-127105-0000, %WER 0.00 [ 0 / 27, 0 ins, 0 del, 0 sub ]
+it ; was ; this ; observation ; that ; drew ; from ; douglas ; not ; immediately ; but ; later ; in ; the ; evening ; a ; reply ; that ; had ; the ; interesting ; consequence ; to ; which ; i ; call ; attention
+=  ;  =  ;  =   ;      =      ;  =   ;  =   ;  =   ;    =    ;  =  ;      =      ;  =  ;   =   ; =  ;  =  ;    =    ; = ;   =   ;  =   ;  =  ;  =  ;      =      ;      =      ; =  ;   =   ; = ;  =   ;     =    
+it ; was ; this ; observation ; that ; drew ; from ; douglas ; not ; immediately ; but ; later ; in ; the ; evening ; a ; reply ; that ; had ; the ; interesting ; consequence ; to ; which ; i ; call ; attention
+================================================================================
+121-127105-0001, %WER 6.67 [ 1 / 15, 0 ins, 1 del, 0 sub ]
+someone ; else ; told ;   a   ; story ; not ; particularly ; effective ; which ; i ; saw ; he ; was ; not ; following
+   =    ;  =   ;  =   ;   D   ;   =   ;  =  ;      =       ;     =     ;   =   ; = ;  =  ; =  ;  =  ;  =  ;     =    
+someone ; else ; told ; <eps> ; story ; not ; particularly ; effective ; which ; i ; saw ; he ; was ; not ; following
+================================================================================
+121-127105-0002, %WER 0.00 [ 0 / 27, 0 ins, 0 del, 0 sub ]
+cried ; one ; of ; the ; women ; he ; took ; no ; notice ; of ; her ; he ; looked ; at ; me ; but ; as ; if ; instead ; of ; me ; he ; saw ; what ; he ; spoke ; of
+  =   ;  =  ; =  ;  =  ;   =   ; =  ;  =   ; =  ;   =    ; =  ;  =  ; =  ;   =    ; =  ; =  ;  =  ; =  ; =  ;    =    ; =  ; =  ; =  ;  =  ;  =   ; =  ;   =   ; = 
+cried ; one ; of ; the ; women ; he ; took ; no ; notice ; of ; her ; he ; looked ; at ; me ; but ; as ; if ; instead ; of ; me ; he ; saw ; what ; he ; spoke ; of
+================================================================================
+1221-135766-0013, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+pearl ; was ; a ; born ; outcast ; of ; the ; infantile ; world
+  =   ;  =  ; = ;  =   ;    =    ; =  ;  =  ;     =     ;   =  
+pearl ; was ; a ; born ; outcast ; of ; the ; infantile ; world
+================================================================================
+1221-135766-0014, %WER 9.09 [ 1 / 11, 0 ins, 0 del, 1 sub ]
+pearl ; saw ; and ; gazed ; intently ; but ; never ; sought ; to ; make ; acquaintance
+  S   ;  =  ;  =  ;   =   ;    =     ;  =  ;   =   ;   =    ; =  ;  =   ;      =      
+ paul ; saw ; and ; gazed ; intently ; but ; never ; sought ; to ; make ; acquaintance
+================================================================================
+1221-135766-0015, %WER 0.00 [ 0 / 8, 0 ins, 0 del, 0 sub ]
+if ; spoken ; to ; she ; would ; not ; speak ; again
+=  ;   =    ; =  ;  =  ;   =   ;  =  ;   =   ;   =  
+if ; spoken ; to ; she ; would ; not ; speak ; again
+================================================================================
+1221-135767-0001, %WER 5.13 [ 2 / 39, 0 ins, 0 del, 2 sub ]
+another ; and ; far ; more ; important ; reason ; than ; the ; delivery ; of ; a ; pair ; of ; embroidered ; gloves ; impelled ; hester ; at ; this ; time ; to ; seek ; an ; interview ; with ;  a  ; personage ; of ; so ; much ; power ; and ; activity ; in ; the ; affairs ; of ; the ; settlement
+   =    ;  =  ;  =  ;  =   ;     =     ;   =    ;  =   ;  =  ;    =     ; =  ; = ;  S   ; =  ;      =      ;   =    ;    =     ;   =    ; =  ;  =   ;  =   ; =  ;  =   ; =  ;     =     ;  =   ;  S  ;     =     ; =  ; =  ;  =   ;   =   ;  =  ;    =     ; =  ;  =  ;    =    ; =  ;  =  ;     =     
+another ; and ; far ; more ; important ; reason ; than ; the ; delivery ; of ; a ; care ; of ; embroidered ; gloves ; impelled ; hester ; at ; this ; time ; to ; seek ; an ; interview ; with ; the ; personage ; of ; so ; much ; power ; and ; activity ; in ; the ; affairs ; of ; the ; settlement
+================================================================================
+1221-135767-0005, %WER 0.00 [ 0 / 14, 0 ins, 0 del, 0 sub ]
+it ; was ; the ; scarlet ; letter ; in ; another ; form ; the ; scarlet ; letter ; endowed ; with ; life
+=  ;  =  ;  =  ;    =    ;   =    ; =  ;    =    ;  =   ;  =  ;    =    ;   =    ;    =    ;  =   ;  =  
+it ; was ; the ; scarlet ; letter ; in ; another ; form ; the ; scarlet ; letter ; endowed ; with ; life
+================================================================================
+1221-135767-0007, %WER 0.00 [ 0 / 32, 0 ins, 0 del, 0 sub ]
+but ; in ; truth ; pearl ; was ; the ; one ; as ; well ; as ; the ; other ; and ; only ; in ; consequence ; of ; that ; identity ; had ; hester ; contrived ; so ; perfectly ; to ; represent ; the ; scarlet ; letter ; in ; her ; appearance
+ =  ; =  ;   =   ;   =   ;  =  ;  =  ;  =  ; =  ;  =   ; =  ;  =  ;   =   ;  =  ;  =   ; =  ;      =      ; =  ;  =   ;    =     ;  =  ;   =    ;     =     ; =  ;     =     ; =  ;     =     ;  =  ;    =    ;   =    ; =  ;  =  ;     =     
+but ; in ; truth ; pearl ; was ; the ; one ; as ; well ; as ; the ; other ; and ; only ; in ; consequence ; of ; that ; identity ; had ; hester ; contrived ; so ; perfectly ; to ; represent ; the ; scarlet ; letter ; in ; her ; appearance
+================================================================================
+1221-135767-0008, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+come ; therefore ; and ; let ; us ; fling ; mud ; at ; them
+ =   ;     =     ;  =  ;  =  ; =  ;   =   ;  =  ; =  ;  =  
+come ; therefore ; and ; let ; us ; fling ; mud ; at ; them
+================================================================================
+1221-135767-0009, %WER 7.69 [ 3 / 39, 0 ins, 0 del, 3 sub ]
+but  ; pearl ; who ; was ; a ; dauntless ; child ; after ; frowning ; stamping ; her ; foot ; and ; shaking ; her ; little ; hand ; with ; a ; variety ; of ; threatening ; gestures ; suddenly ; made ; a ; rush ; at ; the ; knot ; of ; her ; enemies ; and ; put ; them ; all ; to ; flight
+ S   ;   =   ;  =  ;  =  ; = ;     =     ;   =   ;   =   ;    =     ;    =     ;  =  ;  =   ;  =  ;    =    ;  =  ;   =    ;  =   ;  =   ; = ;    =    ; =  ;      S      ;    =     ;    =     ;  =   ; = ;  =   ; =  ;  =  ;  S   ; =  ;  =  ;    =    ;  =  ;  =  ;  =   ;  =  ; =  ;   =   
+that ; pearl ; who ; was ; a ; dauntless ; child ; after ; frowning ; stamping ; her ; foot ; and ; shaking ; her ; little ; hand ; with ; a ; variety ; of ; frightening ; gestures ; suddenly ; made ; a ; rush ; at ; the ; nod  ; of ; her ; enemies ; and ; put ; them ; all ; to ; flight
+================================================================================
+1221-135767-0010, %WER 17.39 [ 4 / 23, 0 ins, 0 del, 4 sub ]
+she ; screamed ; and ; shouted ; too ; with ; a ; terrific ; volume ; of ; sound ; which ; doubtless ; caused ; the ; hearts ; of ; the ; fugitives ;  to  ; quake ; within ; them
+ =  ;    =     ;  =  ;    =    ;  =  ;  =   ; = ;    =     ;   =    ; =  ;   =   ;   =   ;     S     ;   S    ;  =  ;   =    ; =  ;  =  ;     =     ;  S   ;   S   ;   =    ;  =  
+she ; screamed ; and ; shouted ; too ; with ; a ; terrific ; volume ; of ; sound ; which ;  douglas  ; calls  ; the ; hearts ; of ; the ; fugitives ; took ;  wake ; within ; them
+================================================================================
+1221-135767-0012, %WER 5.00 [ 2 / 40, 1 ins, 0 del, 1 sub ]
+they ; approached ; the ; door ; which ; was ; of ; an ; arched ; form ; and ; flanked ; on ; each ; side ; by ; a ; narrow ; tower ; or ; projection ; of ; the ; edifice ; in ; both ; of ; which ; were ; lattice ; windows ; the ; wooden ; shutters ; to ; close ; over ; them ; at ; need ; <eps>
+ =   ;     =      ;  =  ;  =   ;   =   ;  =  ; =  ; =  ;   =    ;  =   ;  =  ;    =    ; =  ;  =   ;  =   ; =  ; = ;   =    ;   =   ; =  ;     =      ; =  ;  =  ;    =    ; =  ;  =   ; =  ;   =   ;  =   ;    =    ;    =    ;  =  ;   =    ;    =     ; =  ;   =   ;  =   ;  =   ; =  ;  S   ;   I  
+they ; approached ; the ; door ; which ; was ; of ; an ; arched ; form ; and ; flanked ; on ; each ; side ; by ; a ; narrow ; tower ; or ; projection ; of ; the ; edifice ; in ; both ; of ; which ; were ; lattice ; windows ; the ; wooden ; shutters ; to ; close ; over ; them ; at ; the  ;  end 
+================================================================================
+1221-135767-0013, %WER 11.76 [ 4 / 34, 0 ins, 2 del, 2 sub ]
+lifting ; the ; iron ; hammer ; that ; hung ; at ; the ; portal ; hester ; prynne ; gave ; a ; summons ; which ; was ; answered ; by ; one ; of ; the ; governors ;     bond     ; servant ; a ;   free   ;  born ; englishman ; but ; now ; a ; seven ; years ; slave
+   =    ;  =  ;  =   ;   =    ;  =   ;  =   ; =  ;  =  ;   =    ;   =    ;   =    ;  =   ; = ;    =    ;   =   ;  =  ;    =     ; =  ;  =  ; =  ;  =  ;     =     ;      S       ;    D    ; = ;    S     ;   D   ;     =      ;  =  ;  =  ; = ;   =   ;   =   ;   =  
+lifting ; the ; iron ; hammer ; that ; hung ; at ; the ; portal ; hester ; prynne ; gave ; a ; summons ; which ; was ; answered ; by ; one ; of ; the ; governors ; bondservants ;  <eps>  ; a ; freeborn ; <eps> ; englishman ; but ; now ; a ; seven ; years ; slave
+================================================================================
+1221-135767-0014, %WER 10.00 [ 2 / 20, 0 ins, 0 del, 2 sub ]
+yea ; his ; honourable ; worship ; is ; within ; but ; he ; hath ; a ; godly ; minister ; or ; two ; with ; him ; and ; likewise ; a ;  leech  
+ =  ;  =  ;     S      ;    =    ; =  ;   =    ;  =  ; =  ;  =   ; = ;   =   ;    =     ; =  ;  =  ;  =   ;  =  ;  =  ;    =     ; = ;    S    
+yea ; his ; honorable  ; worship ; is ; within ; but ; he ; hath ; a ; godly ; minister ; or ; two ; with ; him ; and ; likewise ; a ; leachate
+================================================================================
+1284-1180-0008, %WER 2.70 [ 1 / 37, 0 ins, 0 del, 1 sub ]
+all ; the ; morning ; they ; trudged ; up ; the ; mountain ; path ; and ; at ; noon ; unc ; and ; ojo ; sat ; on ; a ; fallen ; tree ; trunk ; and ; ate ; the ; last ; of ; the ; bread ; which ; the ; old ; munchkin ; had ; placed ; in ; his ; pocket
+ =  ;  =  ;    =    ;  =   ;    =    ; =  ;  =  ;    =     ;  =   ;  =  ; =  ;  =   ;  S  ;  =  ;  =  ;  =  ; =  ; = ;   =    ;  =   ;   =   ;  =  ;  =  ;  =  ;  =   ; =  ;  =  ;   =   ;   =   ;  =  ;  =  ;    =     ;  =  ;   =    ; =  ;  =  ;   =   
+all ; the ; morning ; they ; trudged ; up ; the ; mountain ; path ; and ; at ; noon ; unk ; and ; ojo ; sat ; on ; a ; fallen ; tree ; trunk ; and ; ate ; the ; last ; of ; the ; bread ; which ; the ; old ; munchkin ; had ; placed ; in ; his ; pocket
+================================================================================
+1284-1180-0009, %WER 11.11 [ 2 / 18, 0 ins, 0 del, 2 sub ]
+then ; they ; started ; on ; again ; and ; two ; hours ; later ; came ; in ; sight ; of ; the ; house ; of ; doctor ; pipt
+ =   ;  =   ;    =    ; =  ;   =   ;  =  ;  =  ;   =   ;   =   ;  =   ; =  ;   =   ; =  ;  =  ;   =   ; =  ;   S    ;  S  
+then ; they ; started ; on ; again ; and ; two ; hours ; later ; came ; in ; sight ; of ; the ; house ; of ;   dr   ; pitt
+================================================================================
+1284-1180-0010, %WER 11.11 [ 3 / 27, 0 ins, 1 del, 2 sub ]
+unc  ; knocked ; at ; the ; door ; of ; the ; house ; and ; a ; chubby ;    pleasant   ; faced ; woman ; dressed ; all ; in ; blue ; opened ; it ; and ; greeted ; the ; visitors ; with ; a ; smile
+ S   ;    =    ; =  ;  =  ;  =   ; =  ;  =  ;   =   ;  =  ; = ;   =    ;       S       ;   D   ;   =   ;    =    ;  =  ; =  ;  =   ;   =    ; =  ;  =  ;    =    ;  =  ;    =     ;  =   ; = ;   =  
+hunk ; knocked ; at ; the ; door ; of ; the ; house ; and ; a ; chubby ; pleasantfaced ; <eps> ; woman ; dressed ; all ; in ; blue ; opened ; it ; and ; greeted ; the ; visitors ; with ; a ; smile
+================================================================================
+1284-1180-0011, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+i ; am ; my ; dear ; and ; all ; strangers ; are ; welcome ; to ; my ; home
+= ; =  ; =  ;  =   ;  =  ;  =  ;     =     ;  =  ;    =    ; =  ; =  ;  =  
+i ; am ; my ; dear ; and ; all ; strangers ; are ; welcome ; to ; my ; home
+================================================================================
+1284-1180-0012, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+we ; have ; come ; from ; a ; far ; lonelier ; place ; than ; this ; a ; lonelier ; place
+=  ;  =   ;  =   ;  =   ; = ;  =  ;    =     ;   =   ;  =   ;  =   ; = ;    =     ;   =  
+we ; have ; come ; from ; a ; far ; lonelier ; place ; than ; this ; a ; lonelier ; place
+================================================================================
+1284-1180-0013, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+and ; you ; must ; be ; ojo ; the ; unlucky ; she ; added
+ =  ;  =  ;  =   ; =  ;  =  ;  =  ;    =    ;  =  ;   =  
+and ; you ; must ; be ; ojo ; the ; unlucky ; she ; added
+================================================================================
+1284-1180-0014, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+ojo ; had ; never ; eaten ; such ; a ; fine ; meal ; in ; all ; his ; life
+ =  ;  =  ;   =   ;   =   ;  =   ; = ;  =   ;  =   ; =  ;  =  ;  =  ;  =  
+ojo ; had ; never ; eaten ; such ; a ; fine ; meal ; in ; all ; his ; life
+================================================================================
+1284-1180-0015, %WER 11.76 [ 2 / 17, 0 ins, 1 del, 1 sub ]
+ we  ;  are  ; traveling ; replied ; ojo ; and ; we ; stopped ; at ; your ; house ; just ; to ; rest ; and ; refresh ; ourselves
+ S   ;   D   ;     =     ;    =    ;  =  ;  =  ; =  ;    =    ; =  ;  =   ;   =   ;  =   ; =  ;  =   ;  =  ;    =    ;     =    
+were ; <eps> ; traveling ; replied ; ojo ; and ; we ; stopped ; at ; your ; house ; just ; to ; rest ; and ; refresh ; ourselves
+================================================================================
+1284-1180-0016, %WER 50.00 [ 2 / 4, 1 ins, 0 del, 1 sub ]
+the ; woman ; seemed ; thoughtful ; <eps>
+ =  ;   =   ;   =    ;     S      ;   I  
+the ; woman ; seemed ;    fat     ;  for 
+================================================================================
+1284-1180-0017, %WER 0.00 [ 0 / 36, 0 ins, 0 del, 0 sub ]
+at ; one ; end ; stood ; a ; great ; fireplace ; in ; which ; a ; blue ; log ; was ; blazing ; with ; a ; blue ; flame ; and ; over ; the ; fire ; hung ; four ; kettles ; in ; a ; row ; all ; bubbling ; and ; steaming ; at ; a ; great ; rate
+=  ;  =  ;  =  ;   =   ; = ;   =   ;     =     ; =  ;   =   ; = ;  =   ;  =  ;  =  ;    =    ;  =   ; = ;  =   ;   =   ;  =  ;  =   ;  =  ;  =   ;  =   ;  =   ;    =    ; =  ; = ;  =  ;  =  ;    =     ;  =  ;    =     ; =  ; = ;   =   ;  =  
+at ; one ; end ; stood ; a ; great ; fireplace ; in ; which ; a ; blue ; log ; was ; blazing ; with ; a ; blue ; flame ; and ; over ; the ; fire ; hung ; four ; kettles ; in ; a ; row ; all ; bubbling ; and ; steaming ; at ; a ; great ; rate
+================================================================================
+1284-1180-0018, %WER 2.13 [ 1 / 47, 0 ins, 0 del, 1 sub ]
+it ; takes ; me ; several ; years ; to ; make ; this ; magic ; powder ; but ; at ; this ; moment ; i ; am ; pleased ; to ; say ; it ; is ; nearly ; done ; you ; see ; i ; am ; making ; it ; for ; my ; good ; wife ; margolotte ; who ; wants ; to ; use ; some ; of ; it ; for ; a ; purpose ; of ; her ; own
+=  ;   =   ; =  ;    =    ;   =   ; =  ;  =   ;  =   ;   =   ;   =    ;  =  ; =  ;  =   ;   =    ; = ; =  ;    =    ; =  ;  =  ; =  ; =  ;   =    ;  =   ;  =  ;  =  ; = ; =  ;   =    ; =  ;  =  ; =  ;  =   ;  =   ;     S      ;  =  ;   =   ; =  ;  =  ;  =   ; =  ; =  ;  =  ; = ;    =    ; =  ;  =  ;  = 
+it ; takes ; me ; several ; years ; to ; make ; this ; magic ; powder ; but ; at ; this ; moment ; i ; am ; pleased ; to ; say ; it ; is ; nearly ; done ; you ; see ; i ; am ; making ; it ; for ; my ; good ; wife ;  margolot  ; who ; wants ; to ; use ; some ; of ; it ; for ; a ; purpose ; of ; her ; own
+================================================================================
+1284-1180-0020, %WER 0.00 [ 0 / 20, 0 ins, 0 del, 0 sub ]
+the ; first ; lot ; we ; tested ; on ; our ; glass ; cat ; which ; not ; only ; began ; to ; live ; but ; has ; lived ; ever ; since
+ =  ;   =   ;  =  ; =  ;   =    ; =  ;  =  ;   =   ;  =  ;   =   ;  =  ;  =   ;   =   ; =  ;  =   ;  =  ;  =  ;   =   ;  =   ;   =  
+the ; first ; lot ; we ; tested ; on ; our ; glass ; cat ; which ; not ; only ; began ; to ; live ; but ; has ; lived ; ever ; since
+================================================================================
+237-126133-0008, %WER 10.00 [ 1 / 10, 0 ins, 0 del, 1 sub ]
+asked ; phronsie ; with ; her ; little ; face ; close ; to ; pollys ; own
+  =   ;    S     ;  =   ;  =  ;   =    ;  =   ;   =   ; =  ;   =    ;  = 
+asked ;  fancy   ; with ; her ; little ; face ; close ; to ; pollys ; own
+================================================================================
+237-126133-0009, %WER 11.11 [ 1 / 9, 0 ins, 0 del, 1 sub ]
+now ; youll ; stay ; cried ; van  ; say ; polly ; wont ; you
+ =  ;   =   ;  =   ;   =   ;  S   ;  =  ;   =   ;  =   ;  = 
+now ; youll ; stay ; cried ; anne ; say ; polly ; wont ; you
+================================================================================
+237-126133-0010, %WER 9.52 [ 2 / 21, 0 ins, 0 del, 2 sub ]
+oh ; you ; are ; the ; dearest ; and ; best ; mister ; king ; i ; ever ; saw ; but ; how ; did ; you ; make ; mammy ; let ; her ;   come 
+=  ;  =  ;  =  ;  =  ;    =    ;  =  ;  =   ;   S    ;  =   ; = ;  =   ;  =  ;  =  ;  =  ;  =  ;  =  ;  =   ;   =   ;  =  ;  =  ;    S   
+oh ; you ; are ; the ; dearest ; and ; best ;   mr   ; king ; i ; ever ; saw ; but ; how ; did ; you ; make ; mammy ; let ; her ; collage
+================================================================================
+237-126133-0011, %WER 0.00 [ 0 / 16, 0 ins, 0 del, 0 sub ]
+isnt ; he ; splendid ; cried ; jasper ; in ; intense ; pride ; swelling ; up ; father ; knew ; how ; to ; do ; it
+ =   ; =  ;    =     ;   =   ;   =    ; =  ;    =    ;   =   ;    =     ; =  ;   =    ;  =   ;  =  ; =  ; =  ; = 
+isnt ; he ; splendid ; cried ; jasper ; in ; intense ; pride ; swelling ; up ; father ; knew ; how ; to ; do ; it
+================================================================================
+237-126133-0012, %WER 0.00 [ 0 / 10, 0 ins, 0 del, 0 sub ]
+there ; there ; he ; said ; soothingly ; patting ; her ; brown ; fuzzy ; head
+  =   ;   =   ; =  ;  =   ;     =      ;    =    ;  =  ;   =   ;   =   ;  =  
+there ; there ; he ; said ; soothingly ; patting ; her ; brown ; fuzzy ; head
+================================================================================
+237-126133-0013, %WER 14.29 [ 2 / 14, 0 ins, 1 del, 1 sub ]
+i ; know ; gasped ; polly ; controlling ; her ; sobs ; i ;   wont   ;  only ; i ; cant ; thank ; you
+= ;  =   ;   =    ;   =   ;      =      ;  =  ;  =   ; = ;    S     ;   D   ; = ;  =   ;   =   ;  = 
+i ; know ; gasped ; polly ; controlling ; her ; sobs ; i ; wontonly ; <eps> ; i ; cant ; thank ; you
+================================================================================
+237-126133-0014, %WER 16.67 [ 3 / 18, 0 ins, 1 del, 2 sub ]
+asked ; phronsie ; in ; intense ; interest ; slipping ; down ; out ;   of  ; pollys ; arms ; and ; crowding ; up ; close ; to ; jaspers ; side
+  =   ;    S     ; =  ;    =    ;    =     ;    =     ;  =   ;  S  ;   D   ;   =    ;  =   ;  =  ;    =     ; =  ;   =   ; =  ;    =    ;  =  
+asked ; francie  ; in ; intense ; interest ; slipping ; down ; off ; <eps> ; pollys ; arms ; and ; crowding ; up ; close ; to ; jaspers ; side
+================================================================================
+237-126133-0015, %WER 4.35 [ 1 / 23, 0 ins, 0 del, 1 sub ]
+yes ; all ; alone ; by ; himself ; asserted ; jasper ; vehemently ; and ; winking ; furiously ; to ; the ; others ; to ; stop ; their ; laughing ; he ; did ; now ; truly ; phronsie
+ =  ;  =  ;   =   ; =  ;    =    ;    =     ;   =    ;     =      ;  =  ;    =    ;     =     ; =  ;  =  ;   =    ; =  ;  =   ;   =   ;    =     ; =  ;  =  ;  =  ;   =   ;    S    
+yes ; all ; alone ; by ; himself ; asserted ; jasper ; vehemently ; and ; winking ; furiously ; to ; the ; others ; to ; stop ; their ; laughing ; he ; did ; now ; truly ;  fancy  
+================================================================================
+237-126133-0016, %WER 18.18 [ 2 / 11, 1 ins, 0 del, 1 sub ]
+oh ; no ; jasper ; <eps> ; i ; must ; go ; by ; my ; very ; own ; self
+=  ; =  ;   S    ;   I   ; = ;  =   ; =  ; =  ; =  ;  =   ;  =  ;  =  
+oh ; no ;  jack  ;  sir  ; i ; must ; go ; by ; my ; very ; own ; self
+================================================================================
+237-126133-0017, %WER 5.88 [ 1 / 17, 0 ins, 0 del, 1 sub ]
+there ; jap ; youve ; caught ; it ; laughed ; percy ; while ; the ; others ; screamed ; at ; the ; sight ; of ; jaspers ; face
+  =   ;  =  ;   =   ;   =    ; =  ;    =    ;   =   ;   =   ;  =  ;   =    ;    =     ; =  ;  =  ;   =   ; =  ;    S    ;  =  
+there ; jap ; youve ; caught ; it ; laughed ; percy ; while ; the ; others ; screamed ; at ; the ; sight ; of ;  jasps  ; face
+================================================================================
+237-126133-0018, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+dont ; mind ; it ; polly ; whispered ; jasper ; twasnt ; her ; fault
+ =   ;  =   ; =  ;   =   ;     =     ;   =    ;   =    ;  =  ;   =  
+dont ; mind ; it ; polly ; whispered ; jasper ; twasnt ; her ; fault
+================================================================================
+237-126133-0019, %WER 0.00 [ 0 / 22, 0 ins, 0 del, 0 sub ]
+dear ; me ; ejaculated ; the ; old ; gentleman ; in ; the ; utmost ; amazement ; and ; such ; a ; time ; as ; ive ; had ; to ; get ; her ; here ; too
+ =   ; =  ;     =      ;  =  ;  =  ;     =     ; =  ;  =  ;   =    ;     =     ;  =  ;  =   ; = ;  =   ; =  ;  =  ;  =  ; =  ;  =  ;  =  ;  =   ;  = 
+dear ; me ; ejaculated ; the ; old ; gentleman ; in ; the ; utmost ; amazement ; and ; such ; a ; time ; as ; ive ; had ; to ; get ; her ; here ; too
+================================================================================
+260-123286-0008, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+therefore ; dont ; talk ; to ; me ; about ; views ; and ; prospects
+    =     ;  =   ;  =   ; =  ; =  ;   =   ;   =   ;  =  ;     =    
+therefore ; dont ; talk ; to ; me ; about ; views ; and ; prospects
+================================================================================
+260-123286-0009, %WER 0.00 [ 0 / 17, 0 ins, 0 del, 0 sub ]
+i ; take ; this ; as ; my ; answer ; and ; i ; leave ; the ; professor ; to ; bite ; his ; lips ; with ; impatience
+= ;  =   ;  =   ; =  ; =  ;   =    ;  =  ; = ;   =   ;  =  ;     =     ; =  ;  =   ;  =  ;  =   ;  =   ;     =     
+i ; take ; this ; as ; my ; answer ; and ; i ; leave ; the ; professor ; to ; bite ; his ; lips ; with ; impatience
+================================================================================
+260-123286-0010, %WER 33.33 [ 1 / 3, 0 ins, 0 del, 1 sub ]
+sunday ; august ; sixteenth
+  =    ;   =    ;     S    
+sunday ; august ;     th   
+================================================================================
+260-123286-0011, %WER 0.00 [ 0 / 7, 0 ins, 0 del, 0 sub ]
+nothing ; new ; weather ; unchanged ; the ; wind ; freshens
+   =    ;  =  ;    =    ;     =     ;  =  ;  =   ;    =    
+nothing ; new ; weather ; unchanged ; the ; wind ; freshens
+================================================================================
+260-123286-0012, %WER 14.29 [ 1 / 7, 0 ins, 0 del, 1 sub ]
+but ; there ; seemed ; no ; reason ; to ; fear
+ =  ;   =   ;   =    ; =  ;   =    ; S  ;  =  
+but ; there ; seemed ; no ; reason ; of ; fear
+================================================================================
+260-123286-0013, %WER 7.14 [ 1 / 14, 0 ins, 0 del, 1 sub ]
+the ; shadow ; of ; the ; raft ; was ; clearly ; outlined ; upon ; the ; surface ; of ; the ; waves
+ =  ;   =    ; =  ;  =  ;  =   ;  =  ;    =    ;    =     ;  =   ;  =  ;    =    ; =  ;  =  ;   S  
+the ; shadow ; of ; the ; raft ; was ; clearly ; outlined ; upon ; the ; surface ; of ; the ;  wave
+================================================================================
+260-123286-0014, %WER 14.29 [ 1 / 7, 0 ins, 0 del, 1 sub ]
+truly ; this ; sea ; is ; of ; infinite ; width
+  =   ;  S   ;  =  ; =  ; =  ;    =     ;   =  
+truly ; the  ; sea ; is ; of ; infinite ; width
+================================================================================
+260-123286-0015, %WER 7.14 [ 1 / 14, 1 ins, 0 del, 0 sub ]
+it ; must ; be ; as ; wide ; as ; the ; mediterranean ; or ; the ; atlantic ; and ; why ; not ; <eps> 
+=  ;  =   ; =  ; =  ;  =   ; =  ;  =  ;       =       ; =  ;  =  ;    =     ;  =  ;  =  ;  =  ;   I   
+it ; must ; be ; as ; wide ; as ; the ; mediterranean ; or ; the ; atlantic ; and ; why ; not ; athens
+================================================================================
+260-123286-0016, %WER 0.00 [ 0 / 16, 0 ins, 0 del, 0 sub ]
+these ; thoughts ; agitated ; me ; all ; day ; and ; my ; imagination ; scarcely ; calmed ; down ; after ; several ; hours ; sleep
+  =   ;    =     ;    =     ; =  ;  =  ;  =  ;  =  ; =  ;      =      ;    =     ;   =    ;  =   ;   =   ;    =    ;   =   ;   =  
+these ; thoughts ; agitated ; me ; all ; day ; and ; my ; imagination ; scarcely ; calmed ; down ; after ; several ; hours ; sleep
+================================================================================
+260-123286-0017, %WER 0.00 [ 0 / 10, 0 ins, 0 del, 0 sub ]
+i ; shudder ; as ; i ; recall ; these ; monsters ; to ; my ; remembrance
+= ;    =    ; =  ; = ;   =    ;   =   ;    =     ; =  ; =  ;      =     
+i ; shudder ; as ; i ; recall ; these ; monsters ; to ; my ; remembrance
+================================================================================
+260-123286-0018, %WER 5.88 [ 1 / 17, 0 ins, 0 del, 1 sub ]
+i ; saw ; at ; the ; hamburg ; museum ; the ; skeleton ; of ; one ; of ; these ; creatures ; thirty ; feet ; in ; length
+= ;  =  ; =  ;  =  ;    S    ;   =    ;  =  ;    =     ; =  ;  =  ; =  ;   =   ;     =     ;   =    ;  =   ; =  ;   =   
+i ; saw ; at ; the ;  hamlet ; museum ; the ; skeleton ; of ; one ; of ; these ; creatures ; thirty ; feet ; in ; length
+================================================================================
+260-123286-0019, %WER 6.90 [ 2 / 29, 0 ins, 0 del, 2 sub ]
+i ; suppose ; professor ; liedenbrock ; was ; of ; my ; opinion ; too ; and ; even ; shared ; my ; fears ; for ; after ; having ; examined ; the ; pick ; his ; eyes ; traversed ; the ; ocean ; from ; side ; to ; side
+= ;    =    ;     =     ;      S      ;  =  ; =  ; =  ;    =    ;  =  ;  =  ;  =   ;   =    ; =  ;   =   ;  =  ;   =   ;   =    ;    =     ;  =  ;  S   ;  =  ;  =   ;     =     ;  =  ;   =   ;  =   ;  =   ; =  ;  =  
+i ; suppose ; professor ;  leidenbrad ; was ; of ; my ; opinion ; too ; and ; even ; shared ; my ; fears ; for ; after ; having ; examined ; the ; pig  ; his ; eyes ; traversed ; the ; ocean ; from ; side ; to ; side
+================================================================================
+61-70968-0008, %WER 0.00 [ 0 / 14, 0 ins, 0 del, 0 sub ]
+take ; your ; place ; and ; let ; us ; see ; what ; the ; crystal ; can ; show ; to ; you
+ =   ;  =   ;   =   ;  =  ;  =  ; =  ;  =  ;  =   ;  =  ;    =    ;  =  ;  =   ; =  ;  = 
+take ; your ; place ; and ; let ; us ; see ; what ; the ; crystal ; can ; show ; to ; you
+================================================================================
+61-70968-0009, %WER 0.00 [ 0 / 11, 0 ins, 0 del, 0 sub ]
+like ; as ; not ; young ; master ; though ; i ; am ; an ; old ; man
+ =   ; =  ;  =  ;   =   ;   =    ;   =    ; = ; =  ; =  ;  =  ;  = 
+like ; as ; not ; young ; master ; though ; i ; am ; an ; old ; man
+================================================================================
+61-70968-0010, %WER 3.57 [ 1 / 28, 0 ins, 0 del, 1 sub ]
+forthwith ; all ; ran ; to ; the ; opening ; of ; the ; tent ; to ; see ; what ; might ; be ; amiss ; but ; master ; will ; who ; peeped ; out ; first ; needed ; no ; more ; than ; one ; glance
+    =     ;  =  ;  =  ; =  ;  =  ;    =    ; =  ;  =  ;  =   ; =  ;  =  ;  =   ;   =   ; =  ;   =   ;  =  ;   =    ;  =   ;  =  ;   =    ;  =  ;   =   ;   =    ; =  ;  =   ;  =   ;  =  ;   S   
+forthwith ; all ; ran ; to ; the ; opening ; of ; the ; tent ; to ; see ; what ; might ; be ; amiss ; but ; master ; will ; who ; peeped ; out ; first ; needed ; no ; more ; than ; one ; glanch
+================================================================================
+61-70968-0011, %WER 8.70 [ 2 / 23, 0 ins, 0 del, 2 sub ]
+he ; gave ; way ; to ; the ; others ; very ; readily ; and ; retreated ; unperceived ; by ; the ; squire ; and ; mistress ; fitzooth ; to ; the ; rear ; of ; the ; tent
+=  ;  =   ;  =  ; =  ;  =  ;   =    ;  =   ;    =    ;  =  ;     =     ;      =      ; =  ;  =  ;   =    ;  =  ;    S     ;    S     ; =  ;  =  ;  =   ; =  ;  =  ;  =  
+he ; gave ; way ; to ; the ; others ; very ; readily ; and ; retreated ; unperceived ; by ; the ; squire ; and ;    mr    ; spitzoff ; to ; the ; rear ; of ; the ; tent
+================================================================================
+61-70968-0012, %WER 83.33 [ 5 / 6, 1 ins, 2 del, 2 sub ]
+<eps> ; cries ; of ;      a       ;  nottingham  ;   a   ; nottingham
+  I   ;   =   ; =  ;      S       ;      S       ;   D   ;     D     
+ the  ; cries ; of ; anainghaeyum ; anainghaeyum ; <eps> ;   <eps>   
+================================================================================
+61-70968-0013, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+before ; them ; fled ; the ; stroller ; and ; his ; three ; sons ; capless ; and ; terrified
+  =    ;  =   ;  =   ;  =  ;    =     ;  =  ;  =  ;   =   ;  =   ;    =    ;  =  ;     =    
+before ; them ; fled ; the ; stroller ; and ; his ; three ; sons ; capless ; and ; terrified
+================================================================================
+61-70968-0014, %WER 4.17 [ 1 / 24, 0 ins, 0 del, 1 sub ]
+what ; is ; the ; tumult ; and ; rioting ; cried ; out ; the ; squire ; authoritatively ; and ; he ; blew ; twice ; on ;  a  ; silver ; whistle ; which ; hung ; at ; his ; belt
+ =   ; =  ;  =  ;   =    ;  =  ;    =    ;   =   ;  =  ;  =  ;   =    ;        =        ;  =  ; =  ;  =   ;   =   ; =  ;  S  ;   =    ;    =    ;   =   ;  =   ; =  ;  =  ;  =  
+what ; is ; the ; tumult ; and ; rioting ; cried ; out ; the ; squire ; authoritatively ; and ; he ; blew ; twice ; on ; the ; silver ; whistle ; which ; hung ; at ; his ; belt
+================================================================================
+61-70968-0015, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+nay ; we ; refused ; their ; request ; most ; politely ; most ; noble ; said ; the ; little ; stroller
+ =  ; =  ;    =    ;   =   ;    =    ;  =   ;    =     ;  =   ;   =   ;  =   ;  =  ;   =    ;    =    
+nay ; we ; refused ; their ; request ; most ; politely ; most ; noble ; said ; the ; little ; stroller
+================================================================================
+61-70968-0016, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+and ; then ; they ; became ; vexed ; and ; would ; have ; snatched ; your ; purse ; from ; us
+ =  ;  =   ;  =   ;   =    ;   =   ;  =  ;   =   ;  =   ;    =     ;  =   ;   =   ;  =   ; = 
+and ; then ; they ; became ; vexed ; and ; would ; have ; snatched ; your ; purse ; from ; us
+================================================================================
+61-70968-0017, %WER 22.22 [ 4 / 18, 0 ins, 1 del, 3 sub ]
+i ; could ; not ; see ; my ; boy ; injured ; excellence ; for ; but ; doing ; his ; duty ; as ; one ; of ; cumberlands ;  sons
+= ;   =   ;  =  ;  =  ; =  ;  =  ;    =    ;     S      ;  =  ;  =  ;   =   ;  =  ;  =   ; S  ;  =  ; =  ;      S      ;   D  
+i ; could ; not ; see ; my ; boy ; injured ; excellency ; for ; but ; doing ; his ; duty ; is ; one ; of ;  cumberland ; <eps>
+================================================================================
+61-70968-0018, %WER 16.67 [ 1 / 6, 0 ins, 0 del, 1 sub ]
+so ; i ; did ; push ; this ; fellow
+=  ; = ;  =  ;  =   ;  =   ;   S   
+so ; i ; did ; push ; this ; fella 
+================================================================================
+61-70968-0019, %WER 15.38 [ 2 / 13, 0 ins, 1 del, 1 sub ]
+it ; is ; enough ; said ; george ; gamewell ; sharply ; and ; he ; turned ; upon ; the ; crowd
+=  ; =  ;   D    ;  =   ;   =    ;    =     ;    =    ;  S  ; =  ;   =    ;  =   ;  =  ;   =  
+it ; is ; <eps>  ; said ; george ; gamewell ; sharply ;  as ; he ; turned ; upon ; the ; crowd
+================================================================================
+672-122797-0010, %WER 57.14 [ 4 / 7, 0 ins, 2 del, 2 sub ]
+rejoice ;      in     ;  thy  ; growth ; said ; the ; sunbeams
+   =    ;      S      ;   D   ;   D    ;  =   ;  =  ;    S    
+rejoice ; sennigeroth ; <eps> ; <eps>  ; said ; the ; sundeems
+================================================================================
+672-122797-0011, %WER 20.00 [ 1 / 5, 1 ins, 0 del, 0 sub ]
+and ; then ; what ; happens ; then ; <eps>
+ =  ;  =   ;  =   ;    =    ;  =   ;   I  
+and ; then ; what ; happens ; then ;  ash 
+================================================================================
+672-122797-0012, %WER 0.00 [ 0 / 17, 0 ins, 0 del, 0 sub ]
+i ; would ; fain ; know ; if ; i ; am ; destined ; for ; so ; glorious ; a ; career ; cried ; the ; tree ; rejoicing
+= ;   =   ;  =   ;  =   ; =  ; = ; =  ;    =     ;  =  ; =  ;    =     ; = ;   =    ;   =   ;  =  ;  =   ;     =    
+i ; would ; fain ; know ; if ; i ; am ; destined ; for ; so ; glorious ; a ; career ; cried ; the ; tree ; rejoicing
+================================================================================
+672-122797-0013, %WER 5.56 [ 1 / 18, 1 ins, 0 del, 0 sub ]
+i ; am ; now ; tall ; and ; my ; branches ; spread ; like ; the ; others ; that ; were ; carried ; off ; last ; year ; oh ; <eps>
+= ; =  ;  =  ;  =   ;  =  ; =  ;    =     ;   =    ;  =   ;  =  ;   =    ;  =   ;  =   ;    =    ;  =  ;  =   ;  =   ; =  ;   I  
+i ; am ; now ; tall ; and ; my ; branches ; spread ; like ; the ; others ; that ; were ; carried ; off ; last ; year ; oh ;  ash 
+================================================================================
+672-122797-0014, %WER 42.86 [ 3 / 7, 0 ins, 0 del, 3 sub ]
+were ; i ; but ; already ; on ; the ;  cart
+ S   ; = ;  S  ;    =    ; =  ;  =  ;   S  
+when ; i ; was ; already ; on ; the ; court
+================================================================================
+672-122797-0015, %WER 33.33 [ 4 / 12, 0 ins, 1 del, 3 sub ]
+ were ; i  ;   in  ; the ; warm ; room ; with ; all ; the ;  splendor ; and ; magnificence
+  S   ; S  ;   D   ;  =  ;  =   ;  =   ;  =   ;  =  ;  =  ;     S     ;  =  ;      =      
+where ; im ; <eps> ; the ; warm ; room ; with ; all ; the ; splendour ; and ; magnificence
+================================================================================
+672-122797-0016, %WER 0.00 [ 0 / 17, 0 ins, 0 del, 0 sub ]
+yes ; then ; something ; better ; something ; still ; grander ; will ; surely ; follow ; or ; wherefore ; should ; they ; thus ; ornament ; me
+ =  ;  =   ;     =     ;   =    ;     =     ;   =   ;    =    ;  =   ;   =    ;   =    ; =  ;     =     ;   =    ;  =   ;  =   ;    =     ; = 
+yes ; then ; something ; better ; something ; still ; grander ; will ; surely ; follow ; or ; wherefore ; should ; they ; thus ; ornament ; me
+================================================================================
+672-122797-0017, %WER 0.00 [ 0 / 9, 0 ins, 0 del, 0 sub ]
+something ; better ; something ; still ; grander ; must ; follow ; but ; what
+    =     ;   =    ;     =     ;   =   ;    =    ;  =   ;   =    ;  =  ;  =  
+something ; better ; something ; still ; grander ; must ; follow ; but ; what
+================================================================================
+672-122797-0018, %WER 0.00 [ 0 / 10, 0 ins, 0 del, 0 sub ]
+rejoice ; in ; our ; presence ; said ; the ; air ; and ; the ; sunlight
+   =    ; =  ;  =  ;    =     ;  =   ;  =  ;  =  ;  =  ;  =  ;    =    
+rejoice ; in ; our ; presence ; said ; the ; air ; and ; the ; sunlight
+================================================================================
+672-122797-0019, %WER 0.00 [ 0 / 6, 0 ins, 0 del, 0 sub ]
+rejoice ; in ; thy ; own ; fresh ; youth
+   =    ; =  ;  =  ;  =  ;   =   ;   =  
+rejoice ; in ; thy ; own ; fresh ; youth
+================================================================================
+672-122797-0020, %WER 10.53 [ 2 / 19, 0 ins, 1 del, 1 sub ]
+but  ; the ; tree ;  did  ; not ; rejoice ; at ; all ; he ; grew ; and ; grew ; and ; was ; green ; both ; winter ; and ; summer
+ S   ;  =  ;  =   ;   D   ;  =  ;    =    ; =  ;  =  ; =  ;  =   ;  =  ;  =   ;  =  ;  =  ;   =   ;  =   ;   =    ;  =  ;   =   
+that ; the ; tree ; <eps> ; not ; rejoice ; at ; all ; he ; grew ; and ; grew ; and ; was ; green ; both ; winter ; and ; summer
+================================================================================
+672-122797-0021, %WER 0.00 [ 0 / 13, 0 ins, 0 del, 0 sub ]
+and ; towards ; christmas ; he ; was ; one ; of ; the ; first ; that ; was ; cut ; down
+ =  ;    =    ;     =     ; =  ;  =  ;  =  ; =  ;  =  ;   =   ;  =   ;  =  ;  =  ;  =  
+and ; towards ; christmas ; he ; was ; one ; of ; the ; first ; that ; was ; cut ; down
+================================================================================
+908-157963-0010, %WER 23.08 [ 3 / 13, 0 ins, 1 del, 2 sub ]
+she ; ceasd  ; and ;  smild  ;   in  ; tears ; then ; sat ; down ; in ; her ; silver ; shrine
+ =  ;   S    ;  =  ;    S    ;   D   ;   =   ;  =   ;  =  ;  =   ; =  ;  =  ;   =    ;   =   
+she ; ceased ; and ; smiling ; <eps> ; tears ; then ; sat ; down ; in ; her ; silver ; shrine
+================================================================================
+908-157963-0011, %WER 18.18 [ 4 / 22, 0 ins, 1 del, 3 sub ]
+which ; thou ; dost ; scatter ; on ; every ; little ; blade ; of ; grass ; that ; springs ; revives ; the ; milked ; cow ; and ; tames ; the ;      fire     ; breathing ; steed
+  =   ;  =   ;  =   ;    =    ; =  ;   =   ;   =    ;   =   ; =  ;   =   ;  =   ;    =    ;    =    ;  =  ;   S    ;  S  ;  =  ;   =   ;  =  ;       S       ;     D     ;   =  
+which ; thou ; dost ; scatter ; on ; every ; little ; blade ; of ; grass ; that ; springs ; revives ; the ;  milk  ; tap ; and ; tames ; the ; firebreathing ;   <eps>   ; steed
+================================================================================
+908-157963-0012, %WER 8.33 [ 2 / 24, 0 ins, 1 del, 1 sub ]
+  but    ;  thel ; is ; like ; a ; faint ; cloud ; kindled ; at ; the ; rising ; sun ; i ; vanish ; from ; my ; pearly ; throne ; and ; who ; shall ; find ; my ; place
+   S     ;   D   ; =  ;  =   ; = ;   =   ;   =   ;    =    ; =  ;  =  ;   =    ;  =  ; = ;   =    ;  =   ; =  ;   =    ;   =    ;  =  ;  =  ;   =   ;  =   ; =  ;   =  
+bethphel ; <eps> ; is ; like ; a ; faint ; cloud ; kindled ; at ; the ; rising ; sun ; i ; vanish ; from ; my ; pearly ; throne ; and ; who ; shall ; find ; my ; place
+================================================================================
+908-157963-0013, %WER 9.09 [ 1 / 11, 0 ins, 0 del, 1 sub ]
+and ; why ; it ; scatters ; its ; bright ; beauty ;   thro  ; the ; humid ; air
+ =  ;  =  ; =  ;    =     ;  =  ;   =    ;   =    ;    S    ;  =  ;   =   ;  = 
+and ; why ; it ; scatters ; its ; bright ; beauty ; through ; the ; humid ; air
+================================================================================
+908-157963-0014, %WER 9.09 [ 1 / 11, 0 ins, 0 del, 1 sub ]
+descend ; o  ; little ; cloud ; and ; hover ; before ; the ; eyes ; of ; thel
+   =    ; S  ;   =    ;   =   ;  =  ;   =   ;   =    ;  =  ;  =   ; =  ;  =  
+descend ; oh ; little ; cloud ; and ; hover ; before ; the ; eyes ; of ; thel
+================================================================================
+908-157963-0015, %WER 8.11 [ 3 / 37, 0 ins, 0 del, 3 sub ]
+o ; little ; cloud ; the ; virgin ; said ; i ; charge ; thee ; to ; tell ; me ; why ; thou ; complainest ; now ; when ; in ; one ; hour ; thou ; fade ; away ; then ; we ; shall ; seek ; thee ; but ; not ; find ; ah ; thel ; is ;  like ; to ; thee
+= ;   =    ;   =   ;  =  ;   =    ;  =   ; = ;   =    ;  =   ; =  ;  =   ; =  ;  =  ;  =   ;      =      ;  =  ;  =   ; =  ;  =  ;  =   ;  =   ;  =   ;  =   ;  =   ; =  ;   =   ;  =   ;  =   ;  =  ;  =  ;  =   ; =  ;  S   ; S  ;   S   ; =  ;  =  
+o ; little ; cloud ; the ; virgin ; said ; i ; charge ; thee ; to ; tell ; me ; why ; thou ; complainest ; now ; when ; in ; one ; hour ; thou ; fade ; away ; then ; we ; shall ; seek ; thee ; but ; not ; find ; ah ; fell ; as ; light ; to ; thee
+================================================================================
+908-157963-0016, %WER 0.00 [ 0 / 12, 0 ins, 0 del, 0 sub ]
+i ; pass ; away ; yet ; i ; complain ; and ; no ; one ; hears ; my ; voice
+= ;  =   ;  =   ;  =  ; = ;    =     ;  =  ; =  ;  =  ;   =   ; =  ;   =  
+i ; pass ; away ; yet ; i ; complain ; and ; no ; one ; hears ; my ; voice
+================================================================================
+908-157963-0017, %WER 16.67 [ 2 / 12, 0 ins, 0 del, 2 sub ]
+the ; cloud ; then ; shewd  ; his ; golden ; head ; and ; his ; bright ; form ;  emergd
+ =  ;   =   ;  =   ;   S    ;  =  ;   =    ;  =   ;  =  ;  =  ;   =    ;  =   ;    S   
+the ; cloud ; then ; showed ; his ; golden ; head ; and ; his ; bright ; form ; emerged
+================================================================================
+908-157963-0018, %WER 27.27 [ 3 / 11, 0 ins, 0 del, 3 sub ]
+and ; fearest ; thou ; because ;  i  ; vanish ; and ; am ; seen ; no ;  more
+ =  ;    =    ;  =   ;    =    ;  S  ;   S    ;  =  ; =  ;  =   ; =  ;   S  
+and ; fearest ; thou ; because ; ive ;  age   ; and ; am ; seen ; no ; mirth
+================================================================================
+908-157963-0020, %WER 4.76 [ 1 / 21, 0 ins, 0 del, 1 sub ]
+till ; we ; arise ; linkd  ; in ; a ; golden ; band ; and ; never ; part ; but ; walk ; united ; bearing ; food ; to ; all ; our ; tender ; flowers
+ =   ; =  ;   =   ;   S    ; =  ; = ;   =    ;  =   ;  =  ;   =   ;  =   ;  =  ;  =   ;   =    ;    =    ;  =   ; =  ;  =  ;  =  ;   =    ;    =   
+till ; we ; arise ; linked ; in ; a ; golden ; band ; and ; never ; part ; but ; walk ; united ; bearing ; food ; to ; all ; our ; tender ; flowers
+================================================================================
+908-157963-0021, %WER 8.00 [ 2 / 25, 0 ins, 0 del, 2 sub ]
+lives ; not ; alone ; nor ; or ; itself ; fear ; not ; and ; i ; will ; call ; the ; weak ; worm ; from ; its ; lowly ; bed ; and ; thou ; shalt ; hear ; its ; voice
+  S   ;  =  ;   =   ;  =  ; S  ;   =    ;  =   ;  =  ;  =  ; = ;  =   ;  =   ;  =  ;  =   ;  =   ;  =   ;  =  ;   =   ;  =  ;  =  ;  =   ;   =   ;  =   ;  =  ;   =  
+ lies ; not ; alone ; nor ; of ; itself ; fear ; not ; and ; i ; will ; call ; the ; weak ; worm ; from ; its ; lowly ; bed ; and ; thou ; shalt ; hear ; its ; voice
+================================================================================
+908-157963-0022, %WER 36.36 [ 4 / 11, 0 ins, 0 del, 4 sub ]
+come ; forth  ; worm ; and ; the ; silent ; valley ; to ; thy ; pensive ; queen
+ S   ;   S    ;  =   ;  =  ;  S  ;   =    ;   =    ; =  ;  S  ;    =    ;   =  
+her  ; fourth ; worm ; and ;  a  ; silent ; valley ; to ; lie ; pensive ; queen

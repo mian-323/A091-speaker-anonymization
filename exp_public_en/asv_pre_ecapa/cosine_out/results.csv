@@ -1,0 +1,4 @@
+,dataset,split,gender,enrollment,trial,EER
+0,libri,test,f,original,original,0.0
+1,libri,test,f,original,anon,41.667
+2,libri,test,f,anon,anon,33.102

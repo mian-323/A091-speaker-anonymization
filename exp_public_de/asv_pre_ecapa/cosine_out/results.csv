@@ -1,0 +1,7 @@
+,dataset,split,gender,enrollment,trial,EER
+0,vox-de,test,f,original,original,5.0
+1,vox-de,test,f,original,anon,55.0
+2,vox-de,test,f,anon,anon,50.313
+3,vox-de,test,m,original,original,10.0
+4,vox-de,test,m,original,anon,55.625
+5,vox-de,test,m,anon,anon,45.0

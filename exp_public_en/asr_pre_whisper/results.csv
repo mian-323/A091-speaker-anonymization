@@ -1,0 +1,3 @@
+,dataset,split,asr,WER
+0,libri,test,original,2.476
+1,libri,test,anon,6.905

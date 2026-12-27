@@ -1,0 +1,60 @@
+lang: de
+root_dir: .
+exp_dir: ./exp_public_de
+results_summary_dir: 
+  ./exp_public_de/results_summary/eval_pre_de_whisper
+datasets:
+  en:
+  - name: libri_test
+    data: libri
+    set: test
+    enrolls:
+    - enrolls
+    trials:
+    - trials_f
+  de:
+  - name: vox-de_test
+    data: vox-de
+    set: test
+    enrolls:
+    - enrolls
+    trials:
+    - trials_f
+    - trials_m
+eval_steps:
+  privacy:
+  - asv
+  utility:
+  - asr
+anon_data_suffix: anon
+eval_data_dir: 
+  ./results_de/formatted_data/anon_public_de
+privacy:
+  asv:
+    model_dir: ./models/asv_pre_ecapa
+    vec_type: ecapa
+    evaluation:
+      results_dir: 
+        ./exp_public_de/asv_pre_ecapa
+      distance: cosine
+      plda:
+        model_dir:
+        train_data_dir:
+        anon:
+utility:
+  asr:
+    backend: whisper
+    model_name: asr_pre_whisper
+    model_dir: ./models/whisper-large-v3
+    libri_dir:
+    evaluation:
+      model_dir: 
+        ./models/whisper-large-v3
+      model_path: 
+        ./models/whisper-large-v3
+      model_url: models/whisper-large-v3
+      eval_batchsize: 2
+      results_dir: 
+        ./exp_public_de/asr_pre_whisper
+      recognizer: whisper
+      lang: de

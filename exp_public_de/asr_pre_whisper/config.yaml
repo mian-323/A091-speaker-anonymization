@@ -1,0 +1,8 @@
+model_dir: ./models/whisper-large-v3
+model_path: ./models/whisper-large-v3
+model_url: models/whisper-large-v3
+eval_batchsize: 2
+results_dir: 
+  ./exp_public_de/asr_pre_whisper
+recognizer: whisper
+lang: de

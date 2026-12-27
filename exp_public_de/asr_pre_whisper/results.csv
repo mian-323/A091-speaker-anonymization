@@ -1,0 +1,3 @@
+,dataset,split,asr,WER
+0,vox-de,test,original,18.599
+1,vox-de,test,anon,29.728
